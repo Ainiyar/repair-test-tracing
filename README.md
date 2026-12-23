@@ -2,6 +2,8 @@
 
 **Tracing Individual Test Requirements in Software Repair Benchmarks**
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25548443.svg)](https://doi.org/10.5281/zenodo.25548443)
+
 Two cloudpickle patches each passed 44 of the same 45 tests. Each passed the test the other failed. Both earned zero credit. One restored an exception. The other let a class travel between Python interpreters. By the time the exception fix arrived, the receiving branch already knew how to transfer the class.
 
 ![The cloudpickle example, with each edit run separately and together](opening.svg)
@@ -37,6 +39,8 @@ The event files preserve scoring inputs. The original terminal transcripts and m
 ## Citation and corrections
 
 [Ainiyaer Xilali](https://orcid.org/0009-0006-7780-1019) and [Yutian Chen](https://orcid.org/0009-0003-6180-0378), Fudan University. [Citation metadata](CITATION.cff) and [licenses](LICENSE.md).
+
+Xilali, A., & Chen, Y. (2026). *Replication package for When a Repair Is Graded on Earlier Fixes: Tracing Individual Test Requirements in Software Repair Benchmarks* (Version 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25548443
 
 Cite the exact archive version you use and the upstream datasets identified in SOURCES.md. For a discrepancy, include the relevant task ID, file hash, command and software versions. Remove personal information and credentials from any logs you share.
 
