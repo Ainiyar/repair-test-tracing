@@ -1,0 +1,30 @@
+{
+ "instance_id": "aio-libs__aiohttp-7890",
+ "FAIL_TO_PASS": [
+  "tests/test_websocket_writer.py::test_concurrent_messages[16-<lambda>]",
+  "tests/test_websocket_writer.py::test_concurrent_messages[4096-<lambda>]",
+  "tests/test_websocket_writer.py::test_concurrent_messages[32-<lambda>]"
+ ],
+ "PASS_TO_PASS": [
+  "tests/test_websocket_writer.py::test_pong",
+  "tests/test_websocket_writer.py::test_ping",
+  "tests/test_websocket_writer.py::test_send_text",
+  "tests/test_websocket_writer.py::test_send_binary",
+  "tests/test_websocket_writer.py::test_send_binary_long",
+  "tests/test_websocket_writer.py::test_send_binary_very_long",
+  "tests/test_websocket_writer.py::test_close",
+  "tests/test_websocket_writer.py::test_send_text_masked",
+  "tests/test_websocket_writer.py::test_send_compress_text",
+  "tests/test_websocket_writer.py::test_send_compress_text_notakeover",
+  "tests/test_websocket_writer.py::test_send_compress_text_per_message"
+ ],
+ "repo": "aio-libs/aiohttp",
+ "base_commit": "a5e8aba14868a8b020d3693f8a9a1e7b25f4b14b",
+ "problem_statement": "4d628a8e9c2983aa2864aaa11070a2c3b34686f0e2a8bed915e7d088e149f918",
+ "interface": "74ad25ac42dfe9738093161d2035367358d9fd7de8ce915ead4b90a174b0edb5",
+ "meta": {
+  "llm_metadata": {
+   "code": "A"
+  }
+ }
+}

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+/A509/tmp/
+/A509/py37/
+/A509/cp37/
+/A509/more/
+/A511/modules/
+/A511/submissions/
+/A511/*.csv
+!/A511/inputs.csv
+/*.pdf
+/observed.txt
+/selectorrows.tex
+/.venv/
+/*.parquet
+/v21/

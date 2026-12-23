@@ -1,0 +1,10 @@
+pycqa/docformatter
+beeware/briefcase
+python-markdown/markdown
+pycqa/pyflakes
+roskakori/pygount
+py-pdf/pypdf2
+openai/openai-agents-python
+sdispater/pendulum
+robotpy/cxxheaderparser
+tobymao/sqlglot

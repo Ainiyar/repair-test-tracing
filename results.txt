@@ -1,0 +1,79 @@
+old, new, paired, recovery IDs, pool 7243 11925 3990 78227 3873
+broad, eligible, projects 88 72 27
+within pool old, new, both 68 4 2
+all links and assignments agree [('current', 4), ('lost', 57), ('other', 3803), ('retained', 9)]
+ref 10 8 40 40
+native 10 8 45 54
+ref 9 7 39 39
+native 9 7 39 45
+A Counter({('alt', 'RESOLVED_FULL'): 7, ('base', 'RESOLVED_FULL'): 7})
+C Counter({('alt', 'RESOLVED_FULL'): 4, ('base', 'RESOLVED_FULL'): 4, ('alt', 'RESOLVED_PARTIAL'): 3, ('base', 'RESOLVED_PARTIAL'): 3})
+C-minus-extra-F Counter({('alt', 'RESOLVED_FULL'): 7, ('base', 'RESOLVED_FULL'): 7})
+A-plus-extra-F Counter({('alt', 'RESOLVED_FULL'): 4, ('base', 'RESOLVED_FULL'): 4, ('alt', 'RESOLVED_PARTIAL'): 3, ('base', 'RESOLVED_PARTIAL'): 3})
+776 Counter({('0', '0', '1', '1', '1', '1'): 16, ('0', '1', '0', '1', '1', '1'): 1})
+775 Counter({('0', '0', '1', '1', '1', '1'): 17, ('0', '1', '0', '1', '1', '1'): 1})
+443 Counter({('0', '1', '0', '1', '1', '1'): 3, ('0', '0', '1', '1', '1', '1'): 1})
+53 Counter({('0', '0', '1', '1', '1', '1'): 7, ('0', '1', '0', '1', '1', '1'): 1})
+5189 Counter({('0', '0', '1', '1', '1', '1'): 2, ('0', '1', '0', '1', '1', '1'): 1})
+2401 Counter({('0', '0', '1', '1', '1', '1'): 1})
+1782 Counter({('0', '0', '1', '1', '1', '1'): 1})
+V2 [('gitrun/776-base-gold', 'True'), ('gitrun/776-base-pr', 'False'), ('gitrun/776-parent-pr', 'True'), ('gitrun/775-base-gold', 'True'), ('gitrun/775-base-pr', 'False'), ('gitrun/775-parent-pr', 'True'), ('gitrun/443-base-gold', 'True'), ('gitrun/443-base-pr', 'False'), ('gitrun/443-parent-pr', 'True'), ('gitrun/53-base-gold', 'True'), ('gitrun/53-base-pr', 'False'), ('gitrun/53-parent-pr', 'True')]
+V2.1 [('53', 'gold', 92), ('53', 'none', 91), ('53', 'pr', 92), ('775', 'gold', 95), ('775', 'none', 94), ('775', 'pr', 95), ('776', 'gold', 26), ('776', 'none', 25), ('776', 'pr', 26)]
+archives Counter({('RESOLVED_PARTIAL', 'RESOLVED_FULL'): 6, ('RESOLVED_NO', 'RESOLVED_NO'): 4})
+interventions Counter({('RESOLVED_PARTIAL', 'RESOLVED_FULL', 'RESOLVED_PARTIAL'): 6, ('RESOLVED_NO', 'RESOLVED_PARTIAL', 'RESOLVED_NO'): 2, ('incomplete', 'incomplete', 'incomplete'): 1, ('RESOLVED_NO', 'RESOLVED_NO', 'RESOLVED_NO'): 1})
+20240402_sweagent_gpt4 12.47 12.51
+20240402_rag_claude3opus 3.79 3.84
+tasks, projects 72 27
+project averages flagged, others, random 89.466 65.4715 74.6932
+gap pp, percentile endpoints, sign 23.994492385008865 4.285451072158446 43.4643289401035 Counter({1: 18, 0: 5, -1: 4})
+gap pp, percentile endpoints, sign 14.772790791179196 1.1531207266577894 27.896719244185626 Counter({1: 19, 0: 5, -1: 3})
+pooled disappeared/total in two groups 425 439 4523 4737
+actual, expected, slots 425 400.5356847466839 439
+largest by slots [('pandas-dev/pandas', (14, 0.8928571428571429, 0.5571897290384685, 0.7040286109445457, 321, 310.3154785756483, 325, 430)), ('aio-libs/aiohttp', (9, 0.762962962962963, 0.7938950912635123, 0.7278477748305334, 20, 20.699303713527854, 27, 471))]
+tasks, projects 19 16
+project averages flagged, others, random 77.0833 53.2505 64.0112
+gap pp, percentile endpoints, sign 23.832799145299145 -4.070512820512821 49.826388888888886 Counter({1: 8, 0: 6, -1: 2})
+gap pp, percentile endpoints, sign 13.072127939858454 -3.5391282540614584 29.166666666666668 Counter({1: 8, 0: 6, -1: 2})
+pooled disappeared/total in two groups 21 28 798 833
+actual, expected, slots 21 18.478398800877706 28
+largest by slots [('aio-libs/aiohttp', (2, 0.8333333333333333, 0.5, 0.7467948717948718, 4, 3.980769230769231, 5, 155)), ('getmoto/moto', (2, 1.0, 0.5, 0.75, 3, 2.5, 3, 5))]
+primary 66 {'native': 33, 'ref': 28, 'parent': 28, 'own': 28}
+primary 108 {'native': 51, 'ref': 38, 'parent': 38, 'own': 38}
+primary 120 {'native': 53, 'ref': 39, 'parent': 39, 'own': 39}
+extension 14 {'native': 9, 'ref': 8, 'parent': 8, 'own': 9}
+extension 31 {'native': 16, 'ref': 15, 'parent': 15, 'own': 16}
+extension 36 {'native': 18, 'ref': 17, 'parent': 17, 'own': 18}
+flagged tasks 88
+all 72 27 23.994 4.285 43.464
+first 72 27 23.153 3.844 42.518
+single 51 26 25.459 4.173 45.956
+name_gone 72 27 24.509 3.46 44.962
+added 56 23 42.273 15.639 65.151
+unseen 52 25 26.091 5.335 46.528
+touched 19 16 23.833 -4.071 49.826
+file_kept 16 14 23.693 -8.005 53.373
+shared 126 38 8.649 -7.801 25.734
+reports,full 213 50
+paired pool, old/new flags and intersection 3873 68 4 2
+Counter({('retained', (1, 1)): 3, ('retained', (0, 1)): 3, ('retained', (None, 1)): 2, ('current', (1, 1)): 2, ('current', (0, 1)): 2, ('retained', (None, None)): 1})
+runs by version and validity Counter({('new', 'True'): 214, ('old', 'True'): 210, ('old', 'False'): 16})
+transitions Counter({('stable', 'P'): 153, ('changed_at_landing', 'F'): 27, ('introduced_before', 'absent'): 23, ('stable', 'F'): 1})
+rows of module controls 42
+old_link 1 0 4
+outside_PR_file 19 4 0
+definition 20 5 0
+binding links and IDs 20 19
+dispatch branch interventions 8
+cloudpickle \#153 & 0 & 1 & 1 & 2 & 1 & 2 & 43\\
+aiohttp \#9309 & 0 & 2 & 1 & 3 & 1 & 3 & 166\\
+aiohttp \#9237 & 0 & 4 & 1 & 5 & 1 & 5 & 377\\
+aiohttp \#9238 & 0 & 4 & 2 & 6 & 2 & 6 & 388\\
+Traits \#1115 & 0 & 3 & 15 & 18 & 15 & 18 & 59\\
+
+old_link [('gain misses', 1), ('gain passing', 8), ('stable passing', 8)]
+outside_PR_file [('gain misses', 19)]
+no_landing_lines [('gain misses', 20), ('stable passing', 1)]
+parent [('gain misses', 20)]
+earlier [('gain misses', 20)]
+Full after quotation change 6 installation advice edits ['20250227']
+Landing control with branch removed [{'log': 'M-1.txt', 'masked': '1', 'preserved': '0'}, {'log': 'M-2.txt', 'masked': '1', 'preserved': '0'}]

@@ -1,0 +1,11 @@
+flagged 88
+all 72 27 0.2399 18 4
+noFocus 52 25 0.2609 17 3
+noInspectedIDs 26 16 0.2974 9 2
+noFocusRepos 7 7 0.1905 3 1
+added 56 23 0.4227 17 3
+shared 15 9 0.8889 9 0
+unparameterized 51 26 0.2546 17 3
+onepername 72 27 0.2315 19 3
+addedfocal 56 23 0.4674 19 3
+small 59 25 0.2855 19 3

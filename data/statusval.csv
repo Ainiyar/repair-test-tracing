@@ -1,0 +1,15 @@
+runtime,condition,passed,extra,missing,passed_match,extra_ids
+published,776-base-extra,92,2,1,False,"tests/datetime/test_getters.py::test_is_future,tests/datetime/test_getters.py::test_is_past"
+published,776-base-gold,93,2,0,False,"tests/datetime/test_getters.py::test_is_future,tests/datetime/test_getters.py::test_is_past"
+published,776-base-none,76,2,17,False,"tests/datetime/test_getters.py::test_is_future,tests/datetime/test_getters.py::test_is_past"
+published,776-base-pr,77,2,16,False,"tests/datetime/test_getters.py::test_is_future,tests/datetime/test_getters.py::test_is_past"
+published,776-land-none,93,2,0,False,"tests/datetime/test_getters.py::test_is_future,tests/datetime/test_getters.py::test_is_past"
+published,776-parent-none,92,2,1,False,"tests/datetime/test_getters.py::test_is_future,tests/datetime/test_getters.py::test_is_past"
+published,776-parent-pr,93,2,0,False,"tests/datetime/test_getters.py::test_is_future,tests/datetime/test_getters.py::test_is_past"
+time3,776-base-extra,92,0,1,False,
+time3,776-base-gold,93,0,0,True,
+time3,776-base-none,76,0,17,False,
+time3,776-base-pr,77,0,16,False,
+time3,776-land-none,93,0,0,True,
+time3,776-parent-none,92,0,1,False,
+time3,776-parent-pr,93,0,0,True,

@@ -1,0 +1,9 @@
+arm,edit,repeat,rc,score,passes,missing,extra,direct
+B,add,1,1,0,44,"[""tests/cloudpickle_test.py::CloudPickleTest::test_pickle_reraise""]",[],returned 8002 | disassembly pickle exhausted before seeing STOP
+P,add,1,1,1,45,[],[],raised RuntimeError Synchronized objects should only be shared between processes through inheritance
+H,remove,1,1,0,43,"[""tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_function"", ""tests/cloudpickle_test.py::CloudPickleTest::test_pickle_reraise""]",[],returned 8002 | disassembly pickle exhausted before seeing STOP
+M,remove,1,1,0,44,"[""tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_function""]",[],raised RuntimeError Synchronized objects should only be shared between processes through inheritance
+M,remove,2,1,0,44,"[""tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_function""]",[],raised RuntimeError Synchronized objects should only be shared between processes through inheritance
+H,remove,2,1,0,43,"[""tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_function"", ""tests/cloudpickle_test.py::CloudPickleTest::test_pickle_reraise""]",[],returned 8002 | disassembly pickle exhausted before seeing STOP
+P,add,2,1,1,45,[],[],raised RuntimeError Synchronized objects should only be shared between processes through inheritance
+B,add,2,1,0,44,"[""tests/cloudpickle_test.py::CloudPickleTest::test_pickle_reraise""]",[],returned 8002 | disassembly pickle exhausted before seeing STOP

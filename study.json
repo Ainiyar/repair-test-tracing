@@ -1,0 +1,6387 @@
+{
+ "source": [
+  {
+   "layer": "all",
+   "subset": "all",
+   "rule": "aware",
+   "n": "156",
+   "structural": "139",
+   "available": "156",
+   "comparison": "156",
+   "attempted_apply": "145",
+   "touched_equal": "144",
+   "path_equal": "131",
+   "exact": "131",
+   "independent_available": "139",
+   "independent_match": "121",
+   "content_unique": "0",
+   "abstention": "0"
+  },
+  {
+   "layer": "all",
+   "subset": "all",
+   "rule": "dual",
+   "n": "156",
+   "structural": "139",
+   "available": "150",
+   "comparison": "150",
+   "attempted_apply": "150",
+   "touched_equal": "150",
+   "path_equal": "150",
+   "exact": "150",
+   "independent_available": "133",
+   "independent_match": "128",
+   "content_unique": "6",
+   "abstention": "6"
+  },
+  {
+   "layer": "all",
+   "subset": "all",
+   "rule": "mail",
+   "n": "156",
+   "structural": "139",
+   "available": "156",
+   "comparison": "156",
+   "attempted_apply": "143",
+   "touched_equal": "142",
+   "path_equal": "128",
+   "exact": "128",
+   "independent_available": "139",
+   "independent_match": "118",
+   "content_unique": "0",
+   "abstention": "0"
+  },
+  {
+   "layer": "all",
+   "subset": "all",
+   "rule": "native",
+   "n": "156",
+   "structural": "139",
+   "available": "156",
+   "comparison": "156",
+   "attempted_apply": "150",
+   "touched_equal": "124",
+   "path_equal": "91",
+   "exact": "90",
+   "independent_available": "139",
+   "independent_match": "80",
+   "content_unique": "6",
+   "abstention": "0"
+  },
+  {
+   "layer": "all",
+   "subset": "all",
+   "rule": "parent",
+   "n": "156",
+   "structural": "139",
+   "available": "156",
+   "comparison": "156",
+   "attempted_apply": "145",
+   "touched_equal": "145",
+   "path_equal": "145",
+   "exact": "145",
+   "independent_available": "139",
+   "independent_match": "139",
+   "content_unique": "6",
+   "abstention": "0"
+  },
+  {
+   "layer": "all",
+   "subset": "all",
+   "rule": "reported",
+   "n": "156",
+   "structural": "139",
+   "available": "156",
+   "comparison": "156",
+   "attempted_apply": "150",
+   "touched_equal": "124",
+   "path_equal": "91",
+   "exact": "90",
+   "independent_available": "139",
+   "independent_match": "80",
+   "content_unique": "6",
+   "abstention": "0"
+  },
+  {
+   "layer": "all",
+   "subset": "all",
+   "rule": "scan",
+   "n": "156",
+   "structural": "139",
+   "available": "148",
+   "comparison": "148",
+   "attempted_apply": "148",
+   "touched_equal": "148",
+   "path_equal": "148",
+   "exact": "148",
+   "independent_available": "131",
+   "independent_match": "126",
+   "content_unique": "6",
+   "abstention": "8"
+  },
+  {
+   "layer": "all",
+   "subset": "all",
+   "rule": "topic_fork",
+   "n": "156",
+   "structural": "139",
+   "available": "156",
+   "comparison": "156",
+   "attempted_apply": "155",
+   "touched_equal": "129",
+   "path_equal": "96",
+   "exact": "95",
+   "independent_available": "139",
+   "independent_match": "74",
+   "content_unique": "6",
+   "abstention": "0"
+  }
+ ],
+ "cost": [
+  {
+   "project": "all",
+   "layer": "all",
+   "method": "first_success",
+   "n": "156",
+   "active": "156",
+   "checks": "252",
+   "median_seconds": "0.021506499999999998",
+   "total_seconds": "7.899911000000003"
+  },
+  {
+   "project": "all",
+   "layer": "all",
+   "method": "dual",
+   "n": "156",
+   "active": "156",
+   "checks": "183",
+   "median_seconds": "0.0226875",
+   "total_seconds": "6.568134000000002"
+  },
+  {
+   "project": "all",
+   "layer": "all",
+   "method": "scan",
+   "n": "156",
+   "active": "156",
+   "checks": "2496",
+   "median_seconds": "0.28785950000000005",
+   "total_seconds": "64.83987200000003"
+  },
+  {
+   "project": "all",
+   "layer": "all",
+   "method": "extra_after_dual",
+   "n": "156",
+   "active": "156",
+   "checks": "2313",
+   "median_seconds": "0.271026",
+   "total_seconds": "58.271737999999985"
+  }
+ ],
+ "runtime": [
+  {
+   "project": "jd/tenacity",
+   "pr": "744",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.33247549399675336",
+   "cpu": "0.333024"
+  },
+  {
+   "project": "jd/tenacity",
+   "pr": "744",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.2535758059966611",
+   "cpu": "0.25370200000000004"
+  },
+  {
+   "project": "jd/tenacity",
+   "pr": "744",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.32285381099791266",
+   "cpu": "0.32334999999999997"
+  },
+  {
+   "project": "jd/tenacity",
+   "pr": "744",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.25880760900327004",
+   "cpu": "0.2593609999999984"
+  },
+  {
+   "project": "jd/tenacity",
+   "pr": "743",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.3047067080042325",
+   "cpu": "0.305238"
+  },
+  {
+   "project": "jd/tenacity",
+   "pr": "743",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.25500064200605266",
+   "cpu": "0.255529"
+  },
+  {
+   "project": "jd/tenacity",
+   "pr": "743",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.29137987100693863",
+   "cpu": "0.291612"
+  },
+  {
+   "project": "jd/tenacity",
+   "pr": "743",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.24667663700529374",
+   "cpu": "0.2471070000000033"
+  },
+  {
+   "project": "jd/tenacity",
+   "pr": "734",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.3652764650032623",
+   "cpu": "0.36593600000000004"
+  },
+  {
+   "project": "jd/tenacity",
+   "pr": "734",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.2614568220014917",
+   "cpu": "0.2620499999999999"
+  },
+  {
+   "project": "jd/tenacity",
+   "pr": "734",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.39051260499400087",
+   "cpu": "0.39135200000000014"
+  },
+  {
+   "project": "jd/tenacity",
+   "pr": "734",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.25141289400926325",
+   "cpu": "0.25194899999999976"
+  },
+  {
+   "project": "jd/tenacity",
+   "pr": "741",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "2",
+   "processes": "4",
+   "local_imports": "4",
+   "call_nodes": "4",
+   "seconds": "2.063261022005463",
+   "cpu": "0.5203739999999999"
+  },
+  {
+   "project": "jd/tenacity",
+   "pr": "741",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "2",
+   "processes": "4",
+   "local_imports": "4",
+   "call_nodes": "4",
+   "seconds": "1.8367783220019192",
+   "cpu": "0.2931790000000001"
+  },
+  {
+   "project": "jd/tenacity",
+   "pr": "741",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "2",
+   "processes": "4",
+   "local_imports": "4",
+   "call_nodes": "4",
+   "seconds": "2.2006428349995986",
+   "cpu": "0.50726"
+  },
+  {
+   "project": "jd/tenacity",
+   "pr": "741",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "2",
+   "processes": "4",
+   "local_imports": "4",
+   "call_nodes": "4",
+   "seconds": "1.9281178929959424",
+   "cpu": "0.28403600000000395"
+  },
+  {
+   "project": "pallets/itsdangerous",
+   "pr": "391",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.08345407400338445",
+   "cpu": "0.08396900000000018"
+  },
+  {
+   "project": "pallets/itsdangerous",
+   "pr": "391",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.0746244449983351",
+   "cpu": "0.0750550000000001"
+  },
+  {
+   "project": "pallets/itsdangerous",
+   "pr": "391",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.09128380300535355",
+   "cpu": "0.09193000000000029"
+  },
+  {
+   "project": "pallets/itsdangerous",
+   "pr": "391",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.07465572700311895",
+   "cpu": "0.0750020000000049"
+  },
+  {
+   "project": "pallets/itsdangerous",
+   "pr": "381",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.08632203299202956",
+   "cpu": "0.08675499999999992"
+  },
+  {
+   "project": "pallets/itsdangerous",
+   "pr": "381",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.07861762899847236",
+   "cpu": "0.07898300000000003"
+  },
+  {
+   "project": "pallets/itsdangerous",
+   "pr": "381",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.08940613699087407",
+   "cpu": "0.09004299999999965"
+  },
+  {
+   "project": "pallets/itsdangerous",
+   "pr": "381",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.07305702898884192",
+   "cpu": "0.0733499999999978"
+  },
+  {
+   "project": "pallets/itsdangerous",
+   "pr": "405",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.07786268400377594",
+   "cpu": "0.07723199999999997"
+  },
+  {
+   "project": "pallets/itsdangerous",
+   "pr": "405",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.042049249008414336",
+   "cpu": "0.04267899999999991"
+  },
+  {
+   "project": "pallets/itsdangerous",
+   "pr": "405",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.08093406799889635",
+   "cpu": "0.08172699999999988"
+  },
+  {
+   "project": "pallets/itsdangerous",
+   "pr": "405",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.04540404900035355",
+   "cpu": "0.045795000000001806"
+  },
+  {
+   "project": "python-attrs/attrs",
+   "pr": "1678",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "3",
+   "processes": "6",
+   "local_imports": "6",
+   "call_nodes": "12",
+   "seconds": "4.6441285610053455",
+   "cpu": "1.5583300000000002"
+  },
+  {
+   "project": "python-attrs/attrs",
+   "pr": "1678",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "2",
+   "processes": "4",
+   "local_imports": "4",
+   "call_nodes": "8",
+   "seconds": "2.6316012930037687",
+   "cpu": "0.5865330000000002"
+  },
+  {
+   "project": "python-attrs/attrs",
+   "pr": "1678",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "3",
+   "processes": "6",
+   "local_imports": "6",
+   "call_nodes": "12",
+   "seconds": "4.599769783002557",
+   "cpu": "1.5850879999999998"
+  },
+  {
+   "project": "python-attrs/attrs",
+   "pr": "1678",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "2",
+   "processes": "4",
+   "local_imports": "4",
+   "call_nodes": "8",
+   "seconds": "2.5654112650081515",
+   "cpu": "0.6206360000000046"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "519",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.38921243099321146",
+   "cpu": "0.35007499999999947"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "519",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.2735139930009609",
+   "cpu": "0.27414999999999967"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "519",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.32485935199656524",
+   "cpu": "0.3256990000000002"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "519",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.2572822609945433",
+   "cpu": "0.25780200000000164"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "509",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "5",
+   "processes": "10",
+   "local_imports": "10",
+   "call_nodes": "44",
+   "seconds": "5.139595828004531",
+   "cpu": "1.4318210000000002"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "509",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "32",
+   "seconds": "3.5176995729998453",
+   "cpu": "0.7805019999999998"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "509",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "5",
+   "processes": "10",
+   "local_imports": "10",
+   "call_nodes": "44",
+   "seconds": "5.151918486997602",
+   "cpu": "1.3939409999999999"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "509",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "32",
+   "seconds": "3.7348629139887635",
+   "cpu": "0.7977349999999994"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "506",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "5",
+   "processes": "10",
+   "local_imports": "10",
+   "call_nodes": "440",
+   "seconds": "5.663074309995864",
+   "cpu": "1.453189"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "506",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "336",
+   "seconds": "3.863943324991851",
+   "cpu": "0.8252489999999995"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "506",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "5",
+   "processes": "10",
+   "local_imports": "10",
+   "call_nodes": "440",
+   "seconds": "5.744707881996874",
+   "cpu": "1.4352390000000002"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "506",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "336",
+   "seconds": "3.9240833049989305",
+   "cpu": "0.7859119999999962"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "488",
+   "tier": "merge-head",
+   "layer": "extension",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "5",
+   "processes": "10",
+   "local_imports": "6",
+   "call_nodes": "6",
+   "seconds": "3.862620642001275",
+   "cpu": "1.30806"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "488",
+   "tier": "merge-head",
+   "layer": "extension",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "8",
+   "seconds": "3.2350857609999366",
+   "cpu": "0.7481700000000009"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "488",
+   "tier": "merge-head",
+   "layer": "extension",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "5",
+   "processes": "10",
+   "local_imports": "6",
+   "call_nodes": "6",
+   "seconds": "4.313159306009766",
+   "cpu": "1.409526"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "488",
+   "tier": "merge-head",
+   "layer": "extension",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "8",
+   "seconds": "3.4443797069980064",
+   "cpu": "0.7562129999999954"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "510",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "2",
+   "processes": "4",
+   "local_imports": "4",
+   "call_nodes": "4",
+   "seconds": "1.8308011339977384",
+   "cpu": "0.5866169999999995"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "510",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "2",
+   "processes": "4",
+   "local_imports": "4",
+   "call_nodes": "4",
+   "seconds": "1.6183293369977036",
+   "cpu": "0.3735740000000001"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "510",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "2",
+   "processes": "4",
+   "local_imports": "4",
+   "call_nodes": "4",
+   "seconds": "1.8987256429973058",
+   "cpu": "0.6064949999999998"
+  },
+  {
+   "project": "lepture/mistune",
+   "pr": "510",
+   "tier": "merge-head",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "2",
+   "processes": "4",
+   "local_imports": "4",
+   "call_nodes": "4",
+   "seconds": "1.6078150349931093",
+   "cpu": "0.36366499999999746"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "635",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "3",
+   "processes": "6",
+   "local_imports": "6",
+   "call_nodes": "6",
+   "seconds": "3.521558531996561",
+   "cpu": "0.856736999999999"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "635",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "8",
+   "seconds": "4.223273550000158",
+   "cpu": "0.7334399999999999"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "635",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "3",
+   "processes": "6",
+   "local_imports": "6",
+   "call_nodes": "6",
+   "seconds": "3.5748655759962276",
+   "cpu": "0.8601109999999998"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "635",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "8",
+   "seconds": "4.29439758900844",
+   "cpu": "0.7064829999999986"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "631",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "3",
+   "processes": "6",
+   "local_imports": "6",
+   "call_nodes": "24",
+   "seconds": "3.0003655330074253",
+   "cpu": "0.8364540000000016"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "631",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "32",
+   "seconds": "3.6075392969942186",
+   "cpu": "0.7215389999999999"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "631",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "3",
+   "processes": "6",
+   "local_imports": "6",
+   "call_nodes": "24",
+   "seconds": "3.0501094450009987",
+   "cpu": "0.886314999999998"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "631",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "32",
+   "seconds": "3.596298281001509",
+   "cpu": "0.7569990000000075"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "610",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "3",
+   "processes": "6",
+   "local_imports": "6",
+   "call_nodes": "6",
+   "seconds": "2.9886653599969577",
+   "cpu": "0.8761730000000014"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "610",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "8",
+   "seconds": "3.173281372000929",
+   "cpu": "0.6858579999999996"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "610",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "3",
+   "processes": "6",
+   "local_imports": "6",
+   "call_nodes": "6",
+   "seconds": "2.857477811005083",
+   "cpu": "0.8937529999999985"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "610",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "8",
+   "seconds": "3.1892783959920052",
+   "cpu": "0.701913999999995"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "565",
+   "tier": "merge-head",
+   "layer": "extension",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.421829708997393",
+   "cpu": "0.4227229999999995"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "565",
+   "tier": "merge-head",
+   "layer": "extension",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.3240761199995177",
+   "cpu": "0.3245760000000013"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "565",
+   "tier": "merge-head",
+   "layer": "extension",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.39180450000276323",
+   "cpu": "0.392552000000002"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "565",
+   "tier": "merge-head",
+   "layer": "extension",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.34037967899348587",
+   "cpu": "0.3410420000000087"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "637",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.3217433919926407",
+   "cpu": "0.32062900000000205"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "637",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.18506853299913928",
+   "cpu": "0.18542099999999895"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "637",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.34721350600011647",
+   "cpu": "0.3478999999999992"
+  },
+  {
+   "project": "pytoolz/toolz",
+   "pr": "637",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "0",
+   "processes": "0",
+   "local_imports": "0",
+   "call_nodes": "0",
+   "seconds": "0.18598007199761923",
+   "cpu": "0.18634899999999277"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2578",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "5",
+   "processes": "10",
+   "local_imports": "10",
+   "call_nodes": "34",
+   "seconds": "18.92847795400303",
+   "cpu": "7.4818349999999985"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2578",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "24",
+   "seconds": "8.695920313999522",
+   "cpu": "4.445141999999997"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2578",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "5",
+   "processes": "10",
+   "local_imports": "10",
+   "call_nodes": "34",
+   "seconds": "19.108980268007144",
+   "cpu": "7.504413"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2578",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "24",
+   "seconds": "8.936955126002431",
+   "cpu": "4.424213000000002"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2564",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "5",
+   "processes": "10",
+   "local_imports": "10",
+   "call_nodes": "542",
+   "seconds": "60.378674735999084",
+   "cpu": "7.8041529999999995"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2564",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "8",
+   "seconds": "30.38086702900182",
+   "cpu": "4.571503000000002"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2564",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "5",
+   "processes": "10",
+   "local_imports": "10",
+   "call_nodes": "942",
+   "seconds": "62.0626503060048",
+   "cpu": "7.6670739999999995"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2564",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "8",
+   "seconds": "30.391689882002538",
+   "cpu": "4.586934999999997"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2562",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "5",
+   "processes": "10",
+   "local_imports": "10",
+   "call_nodes": "522",
+   "seconds": "42.575518296987866",
+   "cpu": "8.002795999999996"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2562",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "8",
+   "seconds": "8.510053279009298",
+   "cpu": "4.481497999999998"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2562",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "5",
+   "processes": "10",
+   "local_imports": "10",
+   "call_nodes": "922",
+   "seconds": "43.13765068000066",
+   "cpu": "7.5312100000000015"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2562",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "8",
+   "seconds": "8.589794566010823",
+   "cpu": "4.493864000000002"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2536",
+   "tier": "linear-verified",
+   "layer": "extension",
+   "sample": "different",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "5",
+   "processes": "10",
+   "local_imports": "10",
+   "call_nodes": "130",
+   "seconds": "33.96284203398682",
+   "cpu": "7.8202949999999944"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2536",
+   "tier": "linear-verified",
+   "layer": "extension",
+   "sample": "different",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "8",
+   "seconds": "15.289825354993809",
+   "cpu": "4.483858999999999"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2536",
+   "tier": "linear-verified",
+   "layer": "extension",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "5",
+   "processes": "10",
+   "local_imports": "10",
+   "call_nodes": "530",
+   "seconds": "34.54284171000472",
+   "cpu": "7.529043999999992"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2536",
+   "tier": "linear-verified",
+   "layer": "extension",
+   "sample": "different",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "4",
+   "processes": "8",
+   "local_imports": "8",
+   "call_nodes": "8",
+   "seconds": "15.718558672000654",
+   "cpu": "4.61571"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2575",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "base",
+   "lane": "history",
+   "status": "present",
+   "requests": "3",
+   "processes": "6",
+   "local_imports": "6",
+   "call_nodes": "6",
+   "seconds": "20.85774777000188",
+   "cpu": "5.430904999999999"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2575",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "base",
+   "lane": "patch",
+   "status": "present",
+   "requests": "2",
+   "processes": "4",
+   "local_imports": "4",
+   "call_nodes": "4",
+   "seconds": "11.080985372012947",
+   "cpu": "2.2218850000000003"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2575",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "alt",
+   "lane": "history",
+   "status": "present",
+   "requests": "3",
+   "processes": "6",
+   "local_imports": "6",
+   "call_nodes": "6",
+   "seconds": "21.434233249994577",
+   "cpu": "5.443275"
+  },
+  {
+   "project": "joke2k/faker",
+   "pr": "2575",
+   "tier": "linear-verified",
+   "layer": "core",
+   "sample": "same-control",
+   "profile": "alt",
+   "lane": "patch",
+   "status": "present",
+   "requests": "2",
+   "processes": "4",
+   "local_imports": "4",
+   "call_nodes": "4",
+   "seconds": "10.465699566993862",
+   "cpu": "2.208287999999996"
+  }
+ ],
+ "rows": [
+  {
+   "p": "jd/tenacity",
+   "n": 788,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 1,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-12-01T20:03:27Z",
+   "native_start": "aac059c906170ee7b6ce1aa086a226f3aded5c99",
+   "reference": "aac059c906170ee7b6ce1aa086a226f3aded5c99",
+   "end": "72a0d432ffbd14ef7f5d8d41798a3c296db53cfd",
+   "title": "chore(deps): bump Mergifyio/gha-mergify-ci from 27 to 31 in the github-actions group"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 772,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 2,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-11-01T19:44:08Z",
+   "native_start": "32ac68f0941319c0d2f4fb927f96e4ee29bb46c6",
+   "reference": "32ac68f0941319c0d2f4fb927f96e4ee29bb46c6",
+   "end": "aac059c906170ee7b6ce1aa086a226f3aded5c99",
+   "title": "chore(deps): bump Mergifyio/gha-mergify-ci from 26 to 27 in the github-actions group"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 754,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 3,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-12T13:10:03Z",
+   "native_start": "58c45dc02b33012be37ea634c81e01ae9ccd05a0",
+   "reference": "58c45dc02b33012be37ea634c81e01ae9ccd05a0",
+   "end": "32ac68f0941319c0d2f4fb927f96e4ee29bb46c6",
+   "title": "feat: support Python 3.15"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 744,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 4,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-07T14:29:28Z",
+   "native_start": "b6201eceedfc719e996dcbc3f6c17f21011fb236",
+   "reference": "4410996dd9a96864a2733ce0778bcaa112b72811",
+   "end": "fd84b4bad1305f52c23bff9f4055cd2e3a156410",
+   "title": "docs: read statistics from the retry_with wrapper"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 743,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 5,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-07T14:31:44Z",
+   "native_start": "b6201eceedfc719e996dcbc3f6c17f21011fb236",
+   "reference": "fd84b4bad1305f52c23bff9f4055cd2e3a156410",
+   "end": "58c45dc02b33012be37ea634c81e01ae9ccd05a0",
+   "title": "docs: use the event loop for asyncio address resolution"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 742,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 6,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-07T11:34:05Z",
+   "native_start": "b23844175feb8c62f4ebb0ef0833d993f439fa1f",
+   "reference": "b23844175feb8c62f4ebb0ef0833d993f439fa1f",
+   "end": "4410996dd9a96864a2733ce0778bcaa112b72811",
+   "title": "ci: check built distributions with twine"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 741,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 7,
+   "native": 4.0,
+   "ref": 4.0,
+   "parent": 4.0,
+   "own": 4.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-07T09:44:31Z",
+   "native_start": "4a74682e0186b5f2d25906aa190cd639c705a958",
+   "reference": "4a74682e0186b5f2d25906aa190cd639c705a958",
+   "end": "b6201eceedfc719e996dcbc3f6c17f21011fb236",
+   "title": "fix: only treat None and 0 as \"no wait\""
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 739,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 8,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-07T09:24:44Z",
+   "native_start": "91169719f4fd127d680cafe026f1f95f04292094",
+   "reference": "91169719f4fd127d680cafe026f1f95f04292094",
+   "end": "4a74682e0186b5f2d25906aa190cd639c705a958",
+   "title": "ci: drop the Mergify queue rule"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 737,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 9,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-07T09:22:04Z",
+   "native_start": "2374b61424aab29769c3428b06d576ffc1a5a1d9",
+   "reference": "2374b61424aab29769c3428b06d576ffc1a5a1d9",
+   "end": "91169719f4fd127d680cafe026f1f95f04292094",
+   "title": "ci: drop Mergify dismiss_reviews rule"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 736,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 10,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-07T09:19:23Z",
+   "native_start": "6df1aab1a2df84f2779f5f308c6171df9d051a35",
+   "reference": "6df1aab1a2df84f2779f5f308c6171df9d051a35",
+   "end": "2374b61424aab29769c3428b06d576ffc1a5a1d9",
+   "title": "ci: rely on the ruleset for the ci-gate check"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 734,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 11,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-07T09:13:08Z",
+   "native_start": "8be01b1daf2010566fd936a5c2214efefa43edff",
+   "reference": "5f540fad77cbd90b4bcb21a9b859d5b07c08ba54",
+   "end": "6df1aab1a2df84f2779f5f308c6171df9d051a35",
+   "title": "ci: gate merges on a single ci-gate job"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 733,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 12,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-07T09:05:55Z",
+   "native_start": "8be01b1daf2010566fd936a5c2214efefa43edff",
+   "reference": "8be01b1daf2010566fd936a5c2214efefa43edff",
+   "end": "5f540fad77cbd90b4bcb21a9b859d5b07c08ba54",
+   "title": "chore(mergify): replace deprecated autoqueue with auto_merge_conditions"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 726,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 13,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-01T19:49:18Z",
+   "native_start": "3e58094d3bc414975aad9eadf343a32bdb3b89b3",
+   "reference": "3e58094d3bc414975aad9eadf343a32bdb3b89b3",
+   "end": "8be01b1daf2010566fd936a5c2214efefa43edff",
+   "title": "chore(deps-dev): bump ruff from 0.16.5 to 0.16.9 in the python group"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 725,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 14,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-07T11:32:16Z",
+   "native_start": "b6201eceedfc719e996dcbc3f6c17f21011fb236",
+   "reference": "b6201eceedfc719e996dcbc3f6c17f21011fb236",
+   "end": "b23844175feb8c62f4ebb0ef0833d993f439fa1f",
+   "title": "fix: restore PyPI-compatible package description"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 707,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 15,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-09-01T19:49:51Z",
+   "native_start": "26f719dc73d3c5612b9c1b8d18a7883837790ad8",
+   "reference": "26f719dc73d3c5612b9c1b8d18a7883837790ad8",
+   "end": "3e58094d3bc414975aad9eadf343a32bdb3b89b3",
+   "title": "chore(deps-dev): bump the python group with 2 updates"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 696,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 16,
+   "native": 2.0,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-08-06T06:51:02Z",
+   "native_start": "389aab8b2688f7a1df41c2dd7797eeb18c8baff9",
+   "reference": "389aab8b2688f7a1df41c2dd7797eeb18c8baff9",
+   "end": "949dcfa6c0a4f0109dbbd019ff58208a580d185b",
+   "title": "fix: read the tornado global live instead of an import-time snapshot"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 694,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 17,
+   "native": 5.5,
+   "ref": 5.5,
+   "parent": 5.5,
+   "own": 5.5,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-08-06T06:44:13Z",
+   "native_start": "a09999688c8d3bb3d4ca1716748009954cc7c4d0",
+   "reference": "a09999688c8d3bb3d4ca1716748009954cc7c4d0",
+   "end": "389aab8b2688f7a1df41c2dd7797eeb18c8baff9",
+   "title": "fix: restore support for falsy wait values and callable + strategy"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 683,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 18,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-08-05T15:41:39Z",
+   "native_start": "656e96042460b2dbb00c4de843585374f62a4b96",
+   "reference": "656e96042460b2dbb00c4de843585374f62a4b96",
+   "end": "4299cdf82e9b65bc52a85a53d6b62cf068db0723",
+   "title": "ci: run on pull requests targeting any base branch"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 682,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 19,
+   "native": 2.0,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 3.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-08-05T16:01:16Z",
+   "native_start": "b189e156164c970c15a3ffc54842c878f3695289",
+   "reference": "b189e156164c970c15a3ffc54842c878f3695289",
+   "end": "a09999688c8d3bb3d4ca1716748009954cc7c4d0",
+   "title": "refactor: mark overridden methods with @override"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 681,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 20,
+   "native": 1.0,
+   "ref": 1.0,
+   "parent": 1.0,
+   "own": 1.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-08-05T16:00:55Z",
+   "native_start": "d6690dc06a0beebef9d91018d31fe42db11c2640",
+   "reference": "d6690dc06a0beebef9d91018d31fe42db11c2640",
+   "end": "b189e156164c970c15a3ffc54842c878f3695289",
+   "title": "test: fix possibly-undefined and deprecated call sites"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 680,
+   "tier": "linear-verified",
+   "core": false,
+   "rank": 21,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-08-05T15:49:16Z",
+   "native_start": "e6ef84a1cebc01963106b1aecd598393054e0277",
+   "reference": "e6ef84a1cebc01963106b1aecd598393054e0277",
+   "end": "d6690dc06a0beebef9d91018d31fe42db11c2640",
+   "title": "refactor: declare BaseAction's REPR_FIELDS and NAME as ClassVar"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 679,
+   "tier": "linear-verified",
+   "core": false,
+   "rank": 22,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-08-05T15:48:25Z",
+   "native_start": "69b3fee7bd8ba900782da918b339f05b52272419",
+   "reference": "69b3fee7bd8ba900782da918b339f05b52272419",
+   "end": "e6ef84a1cebc01963106b1aecd598393054e0277",
+   "title": "refactor: drop always-true truthiness checks and enable truthy-bool"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 678,
+   "tier": "linear-verified",
+   "core": false,
+   "rank": 23,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 1.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-08-05T15:43:10Z",
+   "native_start": "7c3c45cf57a3f10f6ee1334b137d607ead4974c1",
+   "reference": "7c3c45cf57a3f10f6ee1334b137d607ead4974c1",
+   "end": "69b3fee7bd8ba900782da918b339f05b52272419",
+   "title": "chore(mypy): enable the strictness options `strict` leaves off"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 677,
+   "tier": "linear-verified",
+   "core": false,
+   "rank": 24,
+   "native": 1.0,
+   "ref": 1.0,
+   "parent": 1.0,
+   "own": 1.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-08-05T15:42:32Z",
+   "native_start": "4299cdf82e9b65bc52a85a53d6b62cf068db0723",
+   "reference": "4299cdf82e9b65bc52a85a53d6b62cf068db0723",
+   "end": "7c3c45cf57a3f10f6ee1334b137d607ead4974c1",
+   "title": "fix: annotate wait_base.__radd__ as taking the int seed from sum()"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 676,
+   "tier": "linear-verified",
+   "core": false,
+   "rank": 25,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-08-05T15:24:56Z",
+   "native_start": "a2af454834c6bb5a1e39d67334031cdaf0f475b5",
+   "reference": "a2af454834c6bb5a1e39d67334031cdaf0f475b5",
+   "end": "656e96042460b2dbb00c4de843585374f62a4b96",
+   "title": "chore(mypy): drop vestigial tornado ignore_missing_imports override"
+  },
+  {
+   "p": "jd/tenacity",
+   "n": 673,
+   "tier": "linear-verified",
+   "core": false,
+   "rank": 26,
+   "native": 1.0,
+   "ref": 1.0,
+   "parent": 1.0,
+   "own": 1.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-08-05T09:38:05Z",
+   "native_start": "2ce8a8ab09ddd674044205cda2438288003a3427",
+   "reference": "2ce8a8ab09ddd674044205cda2438288003a3427",
+   "end": "7246120f9be766a1055088d3ce86e46addafec08",
+   "title": "test: check decorator typing statically instead of with typeguard"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 408,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 1,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2025-06-14T20:07:37Z",
+   "native_start": "f593a0584f2efe929200a20fd1f78f2c3e1dcb04",
+   "reference": "f593a0584f2efe929200a20fd1f78f2c3e1dcb04",
+   "end": "b0410878b9e46bd4c008eeac8cf4ed3d345e69b4",
+   "title": "remove slsa provenance"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 407,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 2,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2025-06-11T19:11:03Z",
+   "native_start": "09a8e058a9cca4cae9fb993d936957278cbec151",
+   "reference": "09a8e058a9cca4cae9fb993d936957278cbec151",
+   "end": "0b92f16a59022b5756311b1ca5ebd67aabef9371",
+   "title": "svg logo"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 406,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 3,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2025-05-28T21:03:54Z",
+   "native_start": "4dffa1963f896a0a311dec3c14f003a5f382c446",
+   "reference": "4dffa1963f896a0a311dec3c14f003a5f382c446",
+   "end": "31f46a3469dbfb2ecf83dd0c4297c1efc508fcca",
+   "title": "remove previously deprecated code"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 405,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 4,
+   "native": 1.0,
+   "ref": 1.0,
+   "parent": 1.0,
+   "own": 1.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2025-05-28T20:57:10Z",
+   "native_start": "117218e006641644a038772e557a3ae6cb1448a1",
+   "reference": "117218e006641644a038772e557a3ae6cb1448a1",
+   "end": "4dffa1963f896a0a311dec3c14f003a5f382c446",
+   "title": "drop end of life python versions"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 404,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 5,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2025-05-28T20:49:24Z",
+   "native_start": "1ad903dddad0e38b6ab25be5e4e7a9189cc5a9a4",
+   "reference": "1ad903dddad0e38b6ab25be5e4e7a9189cc5a9a4",
+   "end": "09a8e058a9cca4cae9fb993d936957278cbec151",
+   "title": "Update project to use uv for dependency management"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 401,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 6,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2025-01-14T21:45:36Z",
+   "native_start": "044bb34b2ac4b8cd5d0ed278d94aba00844e9b9c",
+   "reference": "044bb34b2ac4b8cd5d0ed278d94aba00844e9b9c",
+   "end": "1ad903dddad0e38b6ab25be5e4e7a9189cc5a9a4",
+   "title": "use global contributing guide"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 396,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 7,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-08-06T15:30:49Z",
+   "native_start": "3b42a1f39d36cb2333b4a1c9b17533cda4d3f645",
+   "reference": "3b42a1f39d36cb2333b4a1c9b17533cda4d3f645",
+   "end": "e9620514720116f76dc3884e0c6b2bd651b1c9a8",
+   "title": "[pre-commit.ci] pre-commit autoupdate"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 395,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 8,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-08-03T14:28:42Z",
+   "native_start": "e9881e55236f64c5dfe99f7b6428ef109dc020fa",
+   "reference": "e9881e55236f64c5dfe99f7b6428ef109dc020fa",
+   "end": "3b42a1f39d36cb2333b4a1c9b17533cda4d3f645",
+   "title": "Bump the github-actions group with 3 updates"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 393,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 9,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-07-02T11:16:56Z",
+   "native_start": "14301495f3b1f6c98708909ab94f5b276fa51a98",
+   "reference": "14301495f3b1f6c98708909ab94f5b276fa51a98",
+   "end": "e9881e55236f64c5dfe99f7b6428ef109dc020fa",
+   "title": "[pre-commit.ci] pre-commit autoupdate"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 392,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 10,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-07-01T19:55:55Z",
+   "native_start": "43e3ac27aa5495b087f61bfc9a54db2ac3b7f974",
+   "reference": "43e3ac27aa5495b087f61bfc9a54db2ac3b7f974",
+   "end": "0f354a34b2bfb3db21a8d140816ad970bbe4f0e4",
+   "title": "Bump the github-actions group with 2 updates"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 391,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 11,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-07-01T23:13:36Z",
+   "native_start": "43e3ac27aa5495b087f61bfc9a54db2ac3b7f974",
+   "reference": "0f354a34b2bfb3db21a8d140816ad970bbe4f0e4",
+   "end": "14301495f3b1f6c98708909ab94f5b276fa51a98",
+   "title": "Bump the python-requirements group in /requirements with 4 updates"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 390,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 12,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-06-03T22:25:40Z",
+   "native_start": "582a23c3bf8195c096c245458aeb645dae72134d",
+   "reference": "582a23c3bf8195c096c245458aeb645dae72134d",
+   "end": "43e3ac27aa5495b087f61bfc9a54db2ac3b7f974",
+   "title": "[pre-commit.ci] pre-commit autoupdate"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 388,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 13,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-06-01T14:19:46Z",
+   "native_start": "fc61ea1e57a935d3fafe6caef35bdd9b97418448",
+   "reference": "fc61ea1e57a935d3fafe6caef35bdd9b97418448",
+   "end": "582a23c3bf8195c096c245458aeb645dae72134d",
+   "title": "Bump actions/checkout from 4.1.4 to 4.1.6 in the github-actions group"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 387,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 14,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-06-01T14:14:26Z",
+   "native_start": "6567d656f0386cfe647c9ad5cdfc59e68150487c",
+   "reference": "6567d656f0386cfe647c9ad5cdfc59e68150487c",
+   "end": "fc61ea1e57a935d3fafe6caef35bdd9b97418448",
+   "title": "Bump the python-requirements group in /requirements with 4 updates"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 385,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 15,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-05-11T17:35:05Z",
+   "native_start": "3ddb1ce418712d02f674a171b3f13ab20f6839a7",
+   "reference": "3ddb1ce418712d02f674a171b3f13ab20f6839a7",
+   "end": "6ca10918f91a4903d7cab480ae2084441fe01e72",
+   "title": "test with python 3.13"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 384,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 16,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-05-06T22:29:05Z",
+   "native_start": "5feb31a83b11ca684e3060492244137d680a9add",
+   "reference": "5feb31a83b11ca684e3060492244137d680a9add",
+   "end": "b815a03f394f8186e4e48c5d973292ca0e88fc99",
+   "title": "[pre-commit.ci] pre-commit autoupdate"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 383,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 17,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-05-01T14:55:11Z",
+   "native_start": "f17d65d6853e05f25f1c0179e0f5821dd07f2285",
+   "reference": "f17d65d6853e05f25f1c0179e0f5821dd07f2285",
+   "end": "5feb31a83b11ca684e3060492244137d680a9add",
+   "title": "Bump the github-actions group with 2 updates"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 382,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 18,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-05-01T14:51:06Z",
+   "native_start": "f824f3d955b17e0da5afacc5e4a51bfbf6672b8d",
+   "reference": "f824f3d955b17e0da5afacc5e4a51bfbf6672b8d",
+   "end": "f17d65d6853e05f25f1c0179e0f5821dd07f2285",
+   "title": "Bump the python-requirements group in /requirements with 5 updates"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 381,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 19,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-04-23T23:44:10Z",
+   "native_start": "1285985dac688fd734016b6d905ab6c644f2f1ff",
+   "reference": "4f269f6f0426fd361072630566ee86a833698928",
+   "end": "f824f3d955b17e0da5afacc5e4a51bfbf6672b8d",
+   "title": "Bump the python-requirements group in /requirements with 4 updates"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 380,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 20,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-04-23T23:43:55Z",
+   "native_start": "1285985dac688fd734016b6d905ab6c644f2f1ff",
+   "reference": "1285985dac688fd734016b6d905ab6c644f2f1ff",
+   "end": "4f269f6f0426fd361072630566ee86a833698928",
+   "title": "Bump the github-actions group with 4 updates"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 379,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 21,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-04-16T21:30:35Z",
+   "native_start": "2f69e841d2a979c616a55b226e444694f5d9c962",
+   "reference": "2f69e841d2a979c616a55b226e444694f5d9c962",
+   "end": "060bb1cb68dfd90375be57d6ebec79a0a7b4de6d",
+   "title": "release 2.2.0"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 378,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 22,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2024-04-16T20:09:22Z",
+   "native_start": "93ae366874bbd4f69d90495c45b2cd336387496c",
+   "reference": "93ae366874bbd4f69d90495c45b2cd336387496c",
+   "end": "2f69e841d2a979c616a55b226e444694f5d9c962",
+   "title": "support FIPS builds without SHA-1"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 377,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 23,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-04-16T16:48:22Z",
+   "native_start": "385c0eb7501b121b1fddafe19c547073f5a458a0",
+   "reference": "385c0eb7501b121b1fddafe19c547073f5a458a0",
+   "end": "135eb234ed4a07520779ffb679407b7d27c8ffe6",
+   "title": "Generic serializer"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 374,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 24,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-04-13T20:55:28Z",
+   "native_start": "bc88e945d31c407e16c3f4e1c713c12dd598e58d",
+   "reference": "bc88e945d31c407e16c3f4e1c713c12dd598e58d",
+   "end": "385c0eb7501b121b1fddafe19c547073f5a458a0",
+   "title": "type `Serializer` as generic"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 373,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 25,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-04-13T18:55:05Z",
+   "native_start": "0f15cf139d05d299ce98c9f917442bd0d79ab11c",
+   "reference": "0f15cf139d05d299ce98c9f917442bd0d79ab11c",
+   "end": "bc88e945d31c407e16c3f4e1c713c12dd598e58d",
+   "title": "improve typing"
+  },
+  {
+   "p": "pallets/itsdangerous",
+   "n": 372,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 26,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-04-13T17:54:20Z",
+   "native_start": "1e9550e9c30a1a9c346fed78815c4b23573ffb73",
+   "reference": "1e9550e9c30a1a9c346fed78815c4b23573ffb73",
+   "end": "53efacdf1136edb9462aeca221023a8f9bbd79a9",
+   "title": "drop support for Python 3.7"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1678,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 1,
+   "native": 2.0,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-21T06:42:07Z",
+   "native_start": "89350d09c3756e115917cf5c472cdb1313a239fd",
+   "reference": "89350d09c3756e115917cf5c472cdb1313a239fd",
+   "end": "35eb9d15f8ed9523426c4179016e82fb40b29ea0",
+   "title": "Handle weakref.proxy in asdict()"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1677,
+   "tier": "single-mail-marker",
+   "core": true,
+   "rank": 2,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-12-16T11:57:41Z",
+   "native_start": "baf2e06e5c1113d0dc4a3d1f0a25ec7ac4bbe077",
+   "reference": "baf2e06e5c1113d0dc4a3d1f0a25ec7ac4bbe077",
+   "end": "89350d09c3756e115917cf5c472cdb1313a239fd",
+   "title": "Add agentscan"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1676,
+   "tier": "single-mail-marker",
+   "core": true,
+   "rank": 3,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-12-04T10:01:21Z",
+   "native_start": "cfc9a33b8f8624b8d02075b18a1984fa2f367377",
+   "reference": "cfc9a33b8f8624b8d02075b18a1984fa2f367377",
+   "end": "024bf0140284fa1c8134d3b0e2d950438c54ee4a",
+   "title": "Minor dev cleanups"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1675,
+   "tier": "single-mail-marker",
+   "core": true,
+   "rank": 4,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-12-01T09:28:03Z",
+   "native_start": "5e1ad15afe406f8696c86fbc94cff3f2bd6191fe",
+   "reference": "5e1ad15afe406f8696c86fbc94cff3f2bd6191fe",
+   "end": "5079a77d5e4a6ba394611f54aee3be649ef41837",
+   "title": "typing: Add `__call__` to the `attrs.Converter` stubs"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1674,
+   "tier": "single-mail-marker",
+   "core": true,
+   "rank": 5,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-11-27T09:40:35Z",
+   "native_start": "505dbea6aff7ac1b64407ea74aa83a6b3de74813",
+   "reference": "505dbea6aff7ac1b64407ea74aa83a6b3de74813",
+   "end": "af29c2a4a6f6a874a7b9c5873f5222d131a1f8d2",
+   "title": "Lock down contributions"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1672,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 6,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-11-26T13:53:16Z",
+   "native_start": "c9efbf15a44d364989286658100390849db5aa72",
+   "reference": "c9efbf15a44d364989286658100390849db5aa72",
+   "end": "2c5e657e4eea06c39dcf48fe000e96ff1ac6468e",
+   "title": "Switch dev to 3.15"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1671,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 7,
+   "native": 4.0,
+   "ref": 4.0,
+   "parent": 4.0,
+   "own": 4.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-11-26T12:48:27Z",
+   "native_start": "f5e1e68893daa4186f2a099979c23527347f6998",
+   "reference": "f5e1e68893daa4186f2a099979c23527347f6998",
+   "end": "c9efbf15a44d364989286658100390849db5aa72",
+   "title": "Remove nonexistent symbols from __all__"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1670,
+   "tier": "content-only",
+   "core": true,
+   "rank": 8,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-11-26T12:40:43Z",
+   "native_start": "4a8098356659f37a5832be17aa1d8a40be7d7cec",
+   "reference": "4a8098356659f37a5832be17aa1d8a40be7d7cec",
+   "end": "f5e1e68893daa4186f2a099979c23527347f6998",
+   "title": "Refactor typing tests"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1669,
+   "tier": "single-mail-marker",
+   "core": true,
+   "rank": 9,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-11-26T10:16:34Z",
+   "native_start": "36484c6fb5cf4d6f3436a17f0d81c67776f811c8",
+   "reference": "36484c6fb5cf4d6f3436a17f0d81c67776f811c8",
+   "end": "e32316162a57d19f6ad84034f5eea31a5c853624",
+   "title": "Update & fix typing tests"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1658,
+   "tier": "single-mail-marker",
+   "core": true,
+   "rank": 10,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-11-14T16:02:54Z",
+   "native_start": "7d631343d6bd70dad648c6c7a6d6cd7f2d585b91",
+   "reference": "7d631343d6bd70dad648c6c7a6d6cd7f2d585b91",
+   "end": "2a1fb86d44816afcc60e86d57956ce3604820326",
+   "title": "Update dev & lock GitHub Actions"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1653,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 11,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-11-02T13:04:07Z",
+   "native_start": "c8bb9bfaa2843e7844b5bb13bed4370b51feec4f",
+   "reference": "c8bb9bfaa2843e7844b5bb13bed4370b51feec4f",
+   "end": "9d9f94a043de7fc4012459853a4ed597a5577855",
+   "title": "build(deps): bump the github-actions group with 10 updates"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1649,
+   "tier": "single-mail-marker",
+   "core": true,
+   "rank": 12,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-24T21:28:15Z",
+   "native_start": "ee66e7274852438cc23d4240a1a9cd632fda8b52",
+   "reference": "ee66e7274852438cc23d4240a1a9cd632fda8b52",
+   "end": "c8bb9bfaa2843e7844b5bb13bed4370b51feec4f",
+   "title": "Set ``slots_default`` for better ty support"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1646,
+   "tier": "content-only",
+   "core": true,
+   "rank": 13,
+   "native": 2.0,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-11-23T12:21:57Z",
+   "native_start": "f830e60f9c6485aa7037a52f03fdd28428dfbfc4",
+   "reference": "f830e60f9c6485aa7037a52f03fdd28428dfbfc4",
+   "end": "319c53cc178afe980362c1bd59d8109019e344bd",
+   "title": "Improve astuple performance for atomic dictionary keys and values"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1640,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 14,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-06T04:08:32Z",
+   "native_start": "a602f78ff670f22be90fb8aea501a6cc30e10fdd",
+   "reference": "a602f78ff670f22be90fb8aea501a6cc30e10fdd",
+   "end": "644b4e165bfbeee7e127de6fcbda08b64014316f",
+   "title": "docs: correct two typos in the contribution guide"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1636,
+   "tier": "content-only",
+   "core": true,
+   "rank": 15,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-13T13:56:18Z",
+   "native_start": "0a08cee06960e415f735dec4cf2fb91d669e2433",
+   "reference": "0a08cee06960e415f735dec4cf2fb91d669e2433",
+   "end": "8f76a5262b3b426bfb6a1127f12d49430d168c8b",
+   "title": "Improve astuple performance for nested atomic sequences"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1635,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 16,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-01T12:42:12Z",
+   "native_start": "b0c79abeae3f3af1f6de5e900e36d6367bc944e2",
+   "reference": "b0c79abeae3f3af1f6de5e900e36d6367bc944e2",
+   "end": "bf47028ae4ec31975de7dfd389148756f15ee525",
+   "title": "update dev"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1632,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 17,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-01T08:37:41Z",
+   "native_start": "8f767776326faaed11e6c2974798787f6e19b343",
+   "reference": "8f767776326faaed11e6c2974798787f6e19b343",
+   "end": "b0c79abeae3f3af1f6de5e900e36d6367bc944e2",
+   "title": "build(deps): bump the github-actions group with 4 updates"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1625,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 18,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-01T12:47:10Z",
+   "native_start": "bf47028ae4ec31975de7dfd389148756f15ee525",
+   "reference": "bf47028ae4ec31975de7dfd389148756f15ee525",
+   "end": "a602f78ff670f22be90fb8aea501a6cc30e10fdd",
+   "title": "docs/fix: remove duplicated words in docs and source comment"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1617,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 19,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-09-01T07:04:57Z",
+   "native_start": "764bf92a1c96abe4615b59f3e5a7b738b0340a94",
+   "reference": "764bf92a1c96abe4615b59f3e5a7b738b0340a94",
+   "end": "8f767776326faaed11e6c2974798787f6e19b343",
+   "title": "build(deps): bump the github-actions group with 5 updates"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1615,
+   "tier": "single-mail-marker",
+   "core": true,
+   "rank": 20,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-08-27T07:11:03Z",
+   "native_start": "dc1ca3892c0285f2a3980e1fd08d50728fd1eaec",
+   "reference": "dc1ca3892c0285f2a3980e1fd08d50728fd1eaec",
+   "end": "764bf92a1c96abe4615b59f3e5a7b738b0340a94",
+   "title": "Fix comparison operators in API docs error messages"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1609,
+   "tier": "single-mail-marker",
+   "core": false,
+   "rank": 21,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-08-04T06:35:26Z",
+   "native_start": "24cbcf1b543a7cbc67d74bc4a81602e81466c3fb",
+   "reference": "24cbcf1b543a7cbc67d74bc4a81602e81466c3fb",
+   "end": "b6f6f76d77b48066812d8ebc87e68f5f891baff0",
+   "title": "ci: build docs with default Python, too"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1608,
+   "tier": "content-only",
+   "core": false,
+   "rank": 22,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-08-03T13:18:02Z",
+   "native_start": "e43b1f9026d18a5ac227e7a7c65c7ccbf5d5e07f",
+   "reference": "e43b1f9026d18a5ac227e7a7c65c7ccbf5d5e07f",
+   "end": "65c80d7ddf4ca87b9638334fc24e60080d3dcd9b",
+   "title": "Add tox to lockfile"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1606,
+   "tier": "content-only",
+   "core": false,
+   "rank": 23,
+   "native": 2.0,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-08-02T11:46:58Z",
+   "native_start": "f38b8a3f1625060aa4245930822c34c11c252f83",
+   "reference": "f38b8a3f1625060aa4245930822c34c11c252f83",
+   "end": "f53fc5440d7f86aac4328aec7a563eb48634177f",
+   "title": "Stop evolve dunders from being modified"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1604,
+   "tier": "linear-verified",
+   "core": false,
+   "rank": 24,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-08-02T09:21:00Z",
+   "native_start": "9b98a730bf71cabae9bcedb8a3aac72289c23733",
+   "reference": "9b98a730bf71cabae9bcedb8a3aac72289c23733",
+   "end": "21b5746de7d428efe190ad9b895f68eff5c67c20",
+   "title": "Modernize tox"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1603,
+   "tier": "content-only",
+   "core": false,
+   "rank": 25,
+   "native": 6.5,
+   "ref": 6.5,
+   "parent": 6.5,
+   "own": 6.5,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-08-02T09:06:07Z",
+   "native_start": "c1c1e0e25f855be68caf1d1a1dfa832a25acbf58",
+   "reference": "c1c1e0e25f855be68caf1d1a1dfa832a25acbf58",
+   "end": "9b98a730bf71cabae9bcedb8a3aac72289c23733",
+   "title": "Drop Python 3.9"
+  },
+  {
+   "p": "python-attrs/attrs",
+   "n": 1601,
+   "tier": "single-mail-marker",
+   "core": false,
+   "rank": 26,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-07-31T08:52:25Z",
+   "native_start": "c27ba27258b314e8a03506a7677d47a699130b8f",
+   "reference": "c27ba27258b314e8a03506a7677d47a699130b8f",
+   "end": "ca0f04585d3fb132c6e2f6baa9d7d966d8036760",
+   "title": "Codespeed macro integration"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 519,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 1,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-23T16:14:02Z",
+   "native_start": "4bbaa04c391d650a2e1219781c9a9acd60571cce",
+   "reference": "9e19ee1ee2bc1ed52c85c5f3ee6cc3aac44b7996",
+   "end": "f7ec702edfc1ad5579a76f881238841af266d93c",
+   "title": "End an empty list item at an unindented line"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 516,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 2,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-23T16:10:40Z",
+   "native_start": "4bbaa04c391d650a2e1219781c9a9acd60571cce",
+   "reference": "4bbaa04c391d650a2e1219781c9a9acd60571cce",
+   "end": "9e19ee1ee2bc1ed52c85c5f3ee6cc3aac44b7996",
+   "title": "docs: handle fence metadata in the highlighting example"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 510,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 3,
+   "native": 2.0,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-19T09:42:00Z",
+   "native_start": "d449488ce6baf5bcc386186cc01c40bf2afdc82c",
+   "reference": "d449488ce6baf5bcc386186cc01c40bf2afdc82c",
+   "end": "903ccd9462859c0d3ed2e0d178feb9972e05a191",
+   "title": "Preserve hard line breaks in ReST list items"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 509,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 4,
+   "native": 3.0,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-19T09:42:07Z",
+   "native_start": "d449488ce6baf5bcc386186cc01c40bf2afdc82c",
+   "reference": "903ccd9462859c0d3ed2e0d178feb9972e05a191",
+   "end": "29cbae09b9cee3a724bc763f9d82c8c9648756cd",
+   "title": "Preserve reference definitions parsed inside footnotes"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 508,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 5,
+   "native": 3.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": false,
+   "merged": "2026-10-19T09:42:12Z",
+   "native_start": "d449488ce6baf5bcc386186cc01c40bf2afdc82c",
+   "reference": "29cbae09b9cee3a724bc763f9d82c8c9648756cd",
+   "end": "dae48f845d69987d8050b4d81000d017d4cda1eb",
+   "title": "Use the custom Markdown renderer in the plugin example"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 507,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 6,
+   "native": 3.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": false,
+   "merged": "2026-10-19T09:42:18Z",
+   "native_start": "d449488ce6baf5bcc386186cc01c40bf2afdc82c",
+   "reference": "dae48f845d69987d8050b4d81000d017d4cda1eb",
+   "end": "117c6531b7016ff2dfd330f320f2465c9fd3d7b2",
+   "title": "Document per-document renderer context"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 506,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 7,
+   "native": 4.5,
+   "ref": 2.5,
+   "parent": 2.5,
+   "own": 2.5,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-19T09:42:25Z",
+   "native_start": "d449488ce6baf5bcc386186cc01c40bf2afdc82c",
+   "reference": "117c6531b7016ff2dfd330f320f2465c9fd3d7b2",
+   "end": "61b905c36bc2402d76204193f3f97590b16c899e",
+   "title": "Fix indented definition-list markers"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 505,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 8,
+   "native": 4.5,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-19T09:42:30Z",
+   "native_start": "d449488ce6baf5bcc386186cc01c40bf2afdc82c",
+   "reference": "61b905c36bc2402d76204193f3f97590b16c899e",
+   "end": "397bade9aa6b8babacfa35bfd7cb19fa7f6526c5",
+   "title": "Preserve non-line-break characters in list rendering"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 504,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 9,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-10-16T08:15:51Z",
+   "native_start": "e6bb177bcedf8b1ce4f859a972efa661eb35fe2b",
+   "reference": "188bf4e1438f04a70a105b4d2d5bcdda1c6e630f",
+   "end": "d449488ce6baf5bcc386186cc01c40bf2afdc82c",
+   "title": "docs: demonstrate custom HTML table rendering"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 503,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 10,
+   "native": 9.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": false,
+   "merged": "2026-10-16T08:15:00Z",
+   "native_start": "95923f1fec6ca4bc5bcc7bb8a14fc2221c491556",
+   "reference": "e6bb177bcedf8b1ce4f859a972efa661eb35fe2b",
+   "end": "188bf4e1438f04a70a105b4d2d5bcdda1c6e630f",
+   "title": "perf: ~8% faster rendering by not re-subscripting Callable per token"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 502,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 11,
+   "native": 9.0,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-19T09:42:36Z",
+   "native_start": "95923f1fec6ca4bc5bcc7bb8a14fc2221c491556",
+   "reference": "397bade9aa6b8babacfa35bfd7cb19fa7f6526c5",
+   "end": "a25baf6fe6e532d9bba29198fa810c8e9cb91250",
+   "title": "Fix CommonMark 0.31.2 inline HTML comment recognition"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 501,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 12,
+   "native": 9.0,
+   "ref": 1.0,
+   "parent": 1.0,
+   "own": 1.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-19T09:42:41Z",
+   "native_start": "95923f1fec6ca4bc5bcc7bb8a14fc2221c491556",
+   "reference": "a25baf6fe6e532d9bba29198fa810c8e9cb91250",
+   "end": "c3b9f704bd5c6d792fc070c59721a4ca572c9e77",
+   "title": "Render strikethrough, mark and insert in MarkdownRenderer"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 500,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 13,
+   "native": 2.0,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-19T09:43:23Z",
+   "native_start": "c3b9f704bd5c6d792fc070c59721a4ca572c9e77",
+   "reference": "c3b9f704bd5c6d792fc070c59721a4ca572c9e77",
+   "end": "59ca945af3c0190dcac72dcd9ae0620691aae62d",
+   "title": "Preserve escaped pipes in Markdown table code spans"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 499,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 14,
+   "native": 6.5,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": false,
+   "merged": "2026-10-19T09:44:05Z",
+   "native_start": "d449488ce6baf5bcc386186cc01c40bf2afdc82c",
+   "reference": "40c76b9ea964714b900520c348262a8c5e38f117",
+   "end": "e9e7b4e9611a71204dd12aca1aed033f9e98c601",
+   "title": "Only parse task markers in leading paragraphs"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 497,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 15,
+   "native": 9.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": false,
+   "merged": "2026-10-19T09:43:41Z",
+   "native_start": "a1b50bc12e066e5707ff797f821829bfcdab03b5",
+   "reference": "59ca945af3c0190dcac72dcd9ae0620691aae62d",
+   "end": "26e544f9d3a28735ce6c3a58732b35829a470990",
+   "title": "Prefer longer registered abbreviation matches"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 496,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 16,
+   "native": 3.5,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-14T10:54:55Z",
+   "native_start": "a1b50bc12e066e5707ff797f821829bfcdab03b5",
+   "reference": "c9ea85cae2dc4d5e91ed138368bd6608eabc5337",
+   "end": "95923f1fec6ca4bc5bcc7bb8a14fc2221c491556",
+   "title": "Preserve literal inline syntax in Markdown round trips"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 494,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 17,
+   "native": 9.0,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-19T09:43:47Z",
+   "native_start": "a1b50bc12e066e5707ff797f821829bfcdab03b5",
+   "reference": "26e544f9d3a28735ce6c3a58732b35829a470990",
+   "end": "f20f4402b042bc07f4660a791384808c45a65358",
+   "title": "list: require a digit on an ordered list marker"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 493,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 18,
+   "native": 3.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": false,
+   "merged": "2026-10-14T10:41:47Z",
+   "native_start": "a1b50bc12e066e5707ff797f821829bfcdab03b5",
+   "reference": "b9177711228f3dcad0989be26fb6b6cfe3e11a7c",
+   "end": "799bd312e5b15dd569f2596079d47c515be806f2",
+   "title": "docs: represent table body children as a list of row tokens"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 491,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 19,
+   "native": 3.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": false,
+   "merged": "2026-10-14T10:41:25Z",
+   "native_start": "a1b50bc12e066e5707ff797f821829bfcdab03b5",
+   "reference": "76e00bd1a89057a1483b3603480ecca03aea3e00",
+   "end": "b9177711228f3dcad0989be26fb6b6cfe3e11a7c",
+   "title": "docs: use the URL token attribute in the link renderer example"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 490,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 20,
+   "native": 9.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": false,
+   "merged": "2026-10-19T09:43:53Z",
+   "native_start": "a1b50bc12e066e5707ff797f821829bfcdab03b5",
+   "reference": "f20f4402b042bc07f4660a791384808c45a65358",
+   "end": "029cd5f8f3c8f383763d729ecd3528a3a7ddb9bf",
+   "title": "fix: do not treat a full reference label as a link"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 488,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 21,
+   "native": 3.0,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-14T10:41:09Z",
+   "native_start": "a1b50bc12e066e5707ff797f821829bfcdab03b5",
+   "reference": "4c4e57ed1b1588dc159fdf474e0e9e2b547a9c70",
+   "end": "76e00bd1a89057a1483b3603480ecca03aea3e00",
+   "title": "Preserve code blocks containing indented fence lines"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 487,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 22,
+   "native": 3.5,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-14T10:44:13Z",
+   "native_start": "a1b50bc12e066e5707ff797f821829bfcdab03b5",
+   "reference": "799bd312e5b15dd569f2596079d47c515be806f2",
+   "end": "c9ea85cae2dc4d5e91ed138368bd6608eabc5337",
+   "title": "fix: preserve empty reference destinations in MarkdownRenderer"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 486,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 23,
+   "native": 9.0,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-19T09:43:59Z",
+   "native_start": "a1b50bc12e066e5707ff797f821829bfcdab03b5",
+   "reference": "029cd5f8f3c8f383763d729ecd3528a3a7ddb9bf",
+   "end": "40c76b9ea964714b900520c348262a8c5e38f117",
+   "title": "Preserve literal hashes at the end of headings"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 485,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 24,
+   "native": 6.5,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-19T09:44:30Z",
+   "native_start": "d449488ce6baf5bcc386186cc01c40bf2afdc82c",
+   "reference": "e9e7b4e9611a71204dd12aca1aed033f9e98c601",
+   "end": "e9975d4693c4a95b7f63671f8ff2dfe5a60d2cee",
+   "title": "Keep images with URL alt text from becoming autolinks"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 484,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 25,
+   "native": 3.0,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-19T09:45:22Z",
+   "native_start": "e9975d4693c4a95b7f63671f8ff2dfe5a60d2cee",
+   "reference": "5569f20ae7f16690377ff6d1d5c1a667643f850a",
+   "end": "bc7bb78b6c7b59f984cb5ab5f4a614a0dbe94bea",
+   "title": "Preserve meaningful edge spaces when rendering code spans"
+  },
+  {
+   "p": "lepture/mistune",
+   "n": 481,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 26,
+   "native": 9.0,
+   "ref": 1.0,
+   "parent": 1.0,
+   "own": 1.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-10-19T09:45:16Z",
+   "native_start": "a1b50bc12e066e5707ff797f821829bfcdab03b5",
+   "reference": "e9975d4693c4a95b7f63671f8ff2dfe5a60d2cee",
+   "end": "5569f20ae7f16690377ff6d1d5c1a667643f850a",
+   "title": "fix: preserve leading blank lines in MarkdownRenderer"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 637,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 1,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-09-18T17:06:26Z",
+   "native_start": "d2eba0374a452c2b18fe188b04527e22bda3548c",
+   "reference": "d2eba0374a452c2b18fe188b04527e22bda3548c",
+   "end": "451af60dec590a6010e2babdbf391ea8f815122f",
+   "title": "Add pysentry-pre-commit"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 636,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 2,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-09-18T05:52:09Z",
+   "native_start": "a1e25cbd2c398b534f0736f5838e416202b0cb28",
+   "reference": "a1e25cbd2c398b534f0736f5838e416202b0cb28",
+   "end": "55ce42dc3b6f786ed9d4e38633cc5cfe3622a526",
+   "title": "Support Python 3.15 and refresh dev tooling"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 635,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 3,
+   "native": 2.0,
+   "ref": 1.0,
+   "parent": 1.0,
+   "own": 1.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-09-18T16:40:29Z",
+   "native_start": "a1e25cbd2c398b534f0736f5838e416202b0cb28",
+   "reference": "55ce42dc3b6f786ed9d4e38633cc5cfe3622a526",
+   "end": "d2eba0374a452c2b18fe188b04527e22bda3548c",
+   "title": "Fix interpose([]) raising StopIteration"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 634,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 4,
+   "native": 1.5,
+   "ref": 1.5,
+   "parent": 1.5,
+   "own": 1.5,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-09-17T17:53:32Z",
+   "native_start": "80ddcb3e104eda18838a2e7f7a10b9dc4e8086a8",
+   "reference": "80ddcb3e104eda18838a2e7f7a10b9dc4e8086a8",
+   "end": "a1e25cbd2c398b534f0736f5838e416202b0cb28",
+   "title": "Expose combined `__annotations__` on composed functions (#496)"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 631,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 5,
+   "native": 2.0,
+   "ref": 1.0,
+   "parent": 1.0,
+   "own": 1.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-09-17T15:58:40Z",
+   "native_start": "568c2b8393973cd172a466546c9d95779c452438",
+   "reference": "d2873605815a0285bb46f2768c2bc29d41ca8241",
+   "end": "80ddcb3e104eda18838a2e7f7a10b9dc4e8086a8",
+   "title": "Add tests for get_in defaults, dissoc's size heuristic, and merge's kwarg error"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 624,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 6,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2026-09-17T15:39:05Z",
+   "native_start": "568c2b8393973cd172a466546c9d95779c452438",
+   "reference": "568c2b8393973cd172a466546c9d95779c452438",
+   "end": "d2873605815a0285bb46f2768c2bc29d41ca8241",
+   "title": "Add frozendict signature (Python 3.15 compatibility)"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 611,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 7,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2025-10-17T03:29:39Z",
+   "native_start": "af7f85ad7b083c083aea6edabec417dec4e7fc12",
+   "reference": "af7f85ad7b083c083aea6edabec417dec4e7fc12",
+   "end": "568c2b8393973cd172a466546c9d95779c452438",
+   "title": "Skip `no-commit-to-branch` in CI"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 610,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 8,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2025-10-16T23:40:47Z",
+   "native_start": "5a7e078c941c990dcaca53ac6920e5d5c0b1475f",
+   "reference": "5eee30eb6c35aedffe33ff685b44b9d704cf278a",
+   "end": "af7f85ad7b083c083aea6edabec417dec4e7fc12",
+   "title": "Add sane config for pytest"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 609,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 9,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2025-10-16T16:41:01Z",
+   "native_start": "8aca7ee07a1397b14e42c8f1d8aaaffbc109cd03",
+   "reference": "8aca7ee07a1397b14e42c8f1d8aaaffbc109cd03",
+   "end": "1fb2b9f1b69ab664a264944f4eafc290acce127d",
+   "title": "Add artifact attestation for build provenance"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 608,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 10,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2025-10-16T04:07:54Z",
+   "native_start": "a39cd6785401d8647c2d629a84b393c0a9f7ab5a",
+   "reference": "a39cd6785401d8647c2d629a84b393c0a9f7ab5a",
+   "end": "8aca7ee07a1397b14e42c8f1d8aaaffbc109cd03",
+   "title": "Use correct URL for test-pypi for publishing test wheels"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 607,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 11,
+   "native": 8.0,
+   "ref": 8.0,
+   "parent": 8.0,
+   "own": 8.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2025-10-16T03:51:05Z",
+   "native_start": "688a81257243640db5c4099bdd063f1c31810a72",
+   "reference": "688a81257243640db5c4099bdd063f1c31810a72",
+   "end": "a39cd6785401d8647c2d629a84b393c0a9f7ab5a",
+   "title": "Modernize to use pyproject.toml and drop versioneer"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 603,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 12,
+   "native": 8.5,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2025-10-16T22:54:43Z",
+   "native_start": "08f2604f599847272d801c7f0467451de59fa33a",
+   "reference": "1fb2b9f1b69ab664a264944f4eafc290acce127d",
+   "end": "5a7e078c941c990dcaca53ac6920e5d5c0b1475f",
+   "title": "Raise `LookupError` in partition_all when length is invalid"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 600,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 13,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2025-01-08T17:51:15Z",
+   "native_start": "6cb5e6d5005016ad503507bbb7a58dd7396c6c4b",
+   "reference": "6cb5e6d5005016ad503507bbb7a58dd7396c6c4b",
+   "end": "08f2604f599847272d801c7f0467451de59fa33a",
+   "title": "Add Project Status section to README"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 592,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 14,
+   "native": 1.0,
+   "ref": 1.0,
+   "parent": 1.0,
+   "own": 1.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2025-06-21T20:12:46Z",
+   "native_start": "6cb5e6d5005016ad503507bbb7a58dd7396c6c4b",
+   "reference": "08f2604f599847272d801c7f0467451de59fa33a",
+   "end": "688a81257243640db5c4099bdd063f1c31810a72",
+   "title": "Test against Python 3.14-dev on CI"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 591,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 15,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-10-10T17:11:22Z",
+   "native_start": "07f30a9c75e07a4b7095d0ec93ba4e963504f259",
+   "reference": "07f30a9c75e07a4b7095d0ec93ba4e963504f259",
+   "end": "6cb5e6d5005016ad503507bbb7a58dd7396c6c4b",
+   "title": "Declare support for Python 3.13"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 590,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 16,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-10-04T16:11:36Z",
+   "native_start": "fec5fd6dad77a7b8c6cfee4186ecf2463f013cc9",
+   "reference": "fec5fd6dad77a7b8c6cfee4186ecf2463f013cc9",
+   "end": "037b10a42fcc9d1e42f6b191b85198812a7fa7e3",
+   "title": "Update docs"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 587,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 17,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-09-27T20:35:21Z",
+   "native_start": "fe81c197cacfbba02e4a9857677ae7b33e81de42",
+   "reference": "fe81c197cacfbba02e4a9857677ae7b33e81de42",
+   "end": "fec5fd6dad77a7b8c6cfee4186ecf2463f013cc9",
+   "title": "Test against Python 3.13"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 586,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 18,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-09-27T19:42:04Z",
+   "native_start": "0c2b43a926a3543817240c878c6ded1180c81b71",
+   "reference": "0c2b43a926a3543817240c878c6ded1180c81b71",
+   "end": "fe81c197cacfbba02e4a9857677ae7b33e81de42",
+   "title": "Drop Python 3.7"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 582,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 19,
+   "native": 1.0,
+   "ref": 1.0,
+   "parent": 1.0,
+   "own": 1.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2024-09-27T19:14:21Z",
+   "native_start": "7a0382e326eb2549e4dc7b833dc666a877feca38",
+   "reference": "7a0382e326eb2549e4dc7b833dc666a877feca38",
+   "end": "0c2b43a926a3543817240c878c6ded1180c81b71",
+   "title": "Test fixes for changes in recent upstream Python (#581)"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 574,
+   "tier": "merge-head",
+   "core": true,
+   "rank": 20,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-01-24T02:03:13Z",
+   "native_start": "85be7adaa05c7ff9bb4030813b29fc35e57e4432",
+   "reference": "85be7adaa05c7ff9bb4030813b29fc35e57e4432",
+   "end": "40576797a25ced78fcc898ea128d2b7e542f4ec6",
+   "title": "Minimal maintenance to support Python 3.12 (and drop 3.5 and 3.6)"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 568,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 21,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-01-24T01:24:58Z",
+   "native_start": "9fef85aa68da3eef0f720fe82bb8cffa536b9d73",
+   "reference": "9fef85aa68da3eef0f720fe82bb8cffa536b9d73",
+   "end": "e78db447eb8778a23d4f9ea47d1dee01d81afa07",
+   "title": "LL : typo \"Syndey\" -> \"Sydney\""
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 565,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 22,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2024-01-24T01:26:18Z",
+   "native_start": "9fef85aa68da3eef0f720fe82bb8cffa536b9d73",
+   "reference": "e78db447eb8778a23d4f9ea47d1dee01d81afa07",
+   "end": "85be7adaa05c7ff9bb4030813b29fc35e57e4432",
+   "title": "fix doc, add a blank line to show code snippet correctly"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 555,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 23,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2022-11-03T19:39:10Z",
+   "native_start": "386c75033d64f7be4bac9536cea291b848a47fbf",
+   "reference": "386c75033d64f7be4bac9536cea291b848a47fbf",
+   "end": "9fef85aa68da3eef0f720fe82bb8cffa536b9d73",
+   "title": "Update for released versions of 3.11"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 551,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 24,
+   "native": 3.0,
+   "ref": 3.0,
+   "parent": 3.0,
+   "own": 3.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2022-09-22T17:22:03Z",
+   "native_start": "1aa72df3a75b3584eb26c4456269e9c0afbc043f",
+   "reference": "1aa72df3a75b3584eb26c4456269e9c0afbc043f",
+   "end": "386c75033d64f7be4bac9536cea291b848a47fbf",
+   "title": "Revert \"Faster isiterable when x isn't iterable.\" and add test cases for isiterable"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 550,
+   "tier": "linear-verified",
+   "core": false,
+   "rank": 25,
+   "native": 8.5,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": false,
+   "merged": "2025-10-16T23:04:02Z",
+   "native_start": "1aa72df3a75b3584eb26c4456269e9c0afbc043f",
+   "reference": "5a7e078c941c990dcaca53ac6920e5d5c0b1475f",
+   "end": "5eee30eb6c35aedffe33ff685b44b9d704cf278a",
+   "title": "Use \"yield from\" in merge_sorted"
+  },
+  {
+   "p": "pytoolz/toolz",
+   "n": 545,
+   "tier": "merge-head",
+   "core": false,
+   "rank": 26,
+   "native": 0.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": false,
+   "rgate": false,
+   "merged": "2022-08-18T14:54:10Z",
+   "native_start": "19edc0828ed92b17afd32077632feba142ed2414",
+   "reference": "19edc0828ed92b17afd32077632feba142ed2414",
+   "end": "1aa72df3a75b3584eb26c4456269e9c0afbc043f",
+   "title": "Faster check for isiterable"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2592,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 1,
+   "native": 4.0,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": false,
+   "merged": "2026-12-17T15:25:35Z",
+   "native_start": "7a31c3f60b53c518a821c3cdf277e29ba59b379f",
+   "reference": "2c7635529aa6f7a057b0d4a3638ac1ec72526349",
+   "end": "202d0ba58dbded90e9f0453346f7bc4114ea1c60",
+   "title": "docs: update minimum Python version requirement in README.rst to 3.10+"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2578,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 2,
+   "native": 3.5,
+   "ref": 2.5,
+   "parent": 2.5,
+   "own": 2.5,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-02T17:15:51Z",
+   "native_start": "b0f38add8d3d6a9ab2561f08920674971f073f25",
+   "reference": "8a75372ad60527c7388adbc20dc25479dfe841cd",
+   "end": "60e1dfaac786f72d83235ef05b87e6924f4c6cdd",
+   "title": "Reseed the shared Random in forked child processes"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2575,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 3,
+   "native": 2.0,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-02T17:15:37Z",
+   "native_start": "b0f38add8d3d6a9ab2561f08920674971f073f25",
+   "reference": "b0f38add8d3d6a9ab2561f08920674971f073f25",
+   "end": "8a75372ad60527c7388adbc20dc25479dfe841cd",
+   "title": "Generate CLI repeat seeds on demand"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2564,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 4,
+   "native": 7.5,
+   "ref": 3.0,
+   "parent": 3.0,
+   "own": 3.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T17:54:10Z",
+   "native_start": "b0f38add8d3d6a9ab2561f08920674971f073f25",
+   "reference": "6017ac3a23acc6d10584c90dcee1f2dbf8feba84",
+   "end": "689a148cb1fa0e464518e3f026c29a62e723ce44",
+   "title": "Generate provider docs in the Sphinx source directory"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2562,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 5,
+   "native": 7.5,
+   "ref": 4.0,
+   "parent": 4.0,
+   "own": 4.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T17:30:58Z",
+   "native_start": "b0f38add8d3d6a9ab2561f08920674971f073f25",
+   "reference": "fff8e63d5d62744f2f4c5d3c6fc1351c9dddf887",
+   "end": "c2b97416b8adfdfb1e95483f8c9df75a78ae836c",
+   "title": "perf(providers): cache cumulative weights for weighted random_elements draws"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2561,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 6,
+   "native": 6.5,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": false,
+   "merged": "2026-12-02T17:42:38Z",
+   "native_start": "b0f38add8d3d6a9ab2561f08920674971f073f25",
+   "reference": "1f72cab0f335d644f054e6970742401fae48ef20",
+   "end": "b91361eaf2549eac793bdc9c135797b0fed1deb2",
+   "title": "Docs: Add faker-vedic-astrology-birth-chart to community providers"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2555,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 7,
+   "native": 7.5,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": false,
+   "merged": "2026-12-17T17:53:23Z",
+   "native_start": "7a31c3f60b53c518a821c3cdf277e29ba59b379f",
+   "reference": "c8b8613813f902bb5d11c060ecb4e6f94fee77f6",
+   "end": "6017ac3a23acc6d10584c90dcee1f2dbf8feba84",
+   "title": "Add faker-ja-extended to community providers"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2554,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 8,
+   "native": 7.5,
+   "ref": 3.0,
+   "parent": 3.0,
+   "own": 3.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T17:38:34Z",
+   "native_start": "b0f38add8d3d6a9ab2561f08920674971f073f25",
+   "reference": "e3fa7f7ff27cb4cd567b0153fc79bad93d1fe180",
+   "end": "54d1b6b2854dbef3ff00c612766c05e644902452",
+   "title": "Add en_IN internet provider"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2553,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 9,
+   "native": 7.5,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T17:37:52Z",
+   "native_start": "b0f38add8d3d6a9ab2561f08920674971f073f25",
+   "reference": "bac818bf567706177c48748a03652a3c5b6ab4b6",
+   "end": "e3fa7f7ff27cb4cd567b0153fc79bad93d1fe180",
+   "title": "Add en_IN currency provider with Indian digit grouping"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2552,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 10,
+   "native": 7.5,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T17:37:08Z",
+   "native_start": "b0f38add8d3d6a9ab2561f08920674971f073f25",
+   "reference": "4f479c32ab7c1085deace340466a93039463dc8f",
+   "end": "bac818bf567706177c48748a03652a3c5b6ab4b6",
+   "title": "Add en_IN company provider"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2551,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 11,
+   "native": 7.5,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T17:36:36Z",
+   "native_start": "b0f38add8d3d6a9ab2561f08920674971f073f25",
+   "reference": "7db78c4a51a38d47de407797904b5fdfd43e36b7",
+   "end": "4f479c32ab7c1085deace340466a93039463dc8f",
+   "title": "Use India's country code and SWIFT bank codes in en_IN bank provider"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2550,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 12,
+   "native": 7.5,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T17:35:40Z",
+   "native_start": "b0f38add8d3d6a9ab2561f08920674971f073f25",
+   "reference": "a76365e0530b7df828fd97f625867d29ed0673f5",
+   "end": "7db78c4a51a38d47de407797904b5fdfd43e36b7",
+   "title": "Generate valid mobile and landline numbers for en_IN"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2549,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 13,
+   "native": 7.5,
+   "ref": 6.0,
+   "parent": 6.0,
+   "own": 6.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T17:24:56Z",
+   "native_start": "affa2c5aada23fc5c00127298a8e904375d32832",
+   "reference": "45cc04cd705c2bef27b767b1487ba82bb7b8fb3b",
+   "end": "ea155b52c385b7468dcef750e300e2fb93fd5e8a",
+   "title": "Fix words that mix Latin and Cyrillic letters in provider data"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2547,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 14,
+   "native": 7.5,
+   "ref": 1.0,
+   "parent": 1.0,
+   "own": 1.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T17:21:21Z",
+   "native_start": "affa2c5aada23fc5c00127298a8e904375d32832",
+   "reference": "e4cc70dca833c39dc6185341aa2f7713f38b0b24",
+   "end": "0d5ced49f2aa8a352afd19785669be4ae032bf9d",
+   "title": "Use calendar ages for zh_CN SSN birth dates"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2545,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 15,
+   "native": 4.5,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": false,
+   "merged": "2026-11-20T16:46:55Z",
+   "native_start": "affa2c5aada23fc5c00127298a8e904375d32832",
+   "reference": "3b01093d6df3861c19b7bcf2d966f2877850636f",
+   "end": "b8e88d3f92a078cac1a40d71ee7ba0860ad4dfe6",
+   "title": "docs: fix typo in release process and comments"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2544,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 16,
+   "native": 7.5,
+   "ref": 1.0,
+   "parent": 1.0,
+   "own": 1.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T16:59:07Z",
+   "native_start": "affa2c5aada23fc5c00127298a8e904375d32832",
+   "reference": "3eae21ab39490310cdad192deb4ec3c0fde6a9e2",
+   "end": "c2a1e5ef6b83e51bf68b757ec6e0190343f72ab4",
+   "title": "Generate ko_KR postcodes with assigned prefixes only"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2542,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 17,
+   "native": 6.5,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": false,
+   "merged": "2026-11-20T17:09:44Z",
+   "native_start": "affa2c5aada23fc5c00127298a8e904375d32832",
+   "reference": "5cddb8c5963e205558db07e1f850ee60d08bcfd2",
+   "end": "adb24b33db196ed7c81b7f8ce0f495f5713a925f",
+   "title": "Use randbytes for seeded binary()"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2541,
+   "tier": "single-mail-marker",
+   "core": true,
+   "rank": 18,
+   "native": 6.5,
+   "ref": 0.0,
+   "parent": 0.0,
+   "own": 0.0,
+   "gate": true,
+   "rgate": false,
+   "merged": "2026-11-20T17:44:45Z",
+   "native_start": "affa2c5aada23fc5c00127298a8e904375d32832",
+   "reference": "b6060fd0651bfd7f7ea3c60708d9942864ff6033",
+   "end": "2d591c8361260c06962410d3a1550a2337316e75",
+   "title": "Don't copy list and str elements on every random_elements() call"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2540,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 19,
+   "native": 7.5,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T16:53:30Z",
+   "native_start": "affa2c5aada23fc5c00127298a8e904375d32832",
+   "reference": "636446b4b33258a328d155920100a1f59d0230d2",
+   "end": "84861deeeeeb3ed7a4b5174110be093a4d20e0ec",
+   "title": "Fix es_AR name_female() and name_male() raising AttributeError"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2539,
+   "tier": "linear-verified",
+   "core": true,
+   "rank": 20,
+   "native": 7.5,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T16:47:17Z",
+   "native_start": "affa2c5aada23fc5c00127298a8e904375d32832",
+   "reference": "40f614c19efcdd60da0071f5fa0b0eeca344e7e6",
+   "end": "b43a2ecafdf88829d1d2e40ffc63fe5e758ca578",
+   "title": "Fix unique proxy failing on list, set and dict arguments"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2536,
+   "tier": "linear-verified",
+   "core": false,
+   "rank": 21,
+   "native": 7.5,
+   "ref": 1.0,
+   "parent": 1.0,
+   "own": 1.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T15:55:03Z",
+   "native_start": "affa2c5aada23fc5c00127298a8e904375d32832",
+   "reference": "53c99df19cf243aaadc558bb497ec0959d1e87ac",
+   "end": "95468507cf77ae44255ba41f3b230fc6ae03750f",
+   "title": "Fix id_ID postcodes starting with 0"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2535,
+   "tier": "linear-verified",
+   "core": false,
+   "rank": 22,
+   "native": 7.5,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T15:55:22Z",
+   "native_start": "affa2c5aada23fc5c00127298a8e904375d32832",
+   "reference": "95468507cf77ae44255ba41f3b230fc6ae03750f",
+   "end": "d93d7610a0419c64aa9403af5ccc148cff6f12d5",
+   "title": "Fix id_ID license plates using invalid region codes and numbers"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2533,
+   "tier": "linear-verified",
+   "core": false,
+   "rank": 23,
+   "native": 7.5,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T15:55:50Z",
+   "native_start": "affa2c5aada23fc5c00127298a8e904375d32832",
+   "reference": "d93d7610a0419c64aa9403af5ccc148cff6f12d5",
+   "end": "4ecd55cd12d282dad6a60425e52806e9a05d56ff",
+   "title": "Add id_ID ssn provider for the Indonesian NIK"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2532,
+   "tier": "linear-verified",
+   "core": false,
+   "rank": 24,
+   "native": 7.5,
+   "ref": 2.0,
+   "parent": 2.0,
+   "own": 2.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T15:56:01Z",
+   "native_start": "affa2c5aada23fc5c00127298a8e904375d32832",
+   "reference": "4ecd55cd12d282dad6a60425e52806e9a05d56ff",
+   "end": "eb40ba0ae8b1ec1dae5e799fbc06033435ecbf47",
+   "title": "Fix id_ID phone numbers keeping the trunk prefix 0 after +62"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2531,
+   "tier": "linear-verified",
+   "core": false,
+   "rank": 25,
+   "native": 7.5,
+   "ref": 3.5,
+   "parent": 3.5,
+   "own": 3.5,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T15:51:34Z",
+   "native_start": "affa2c5aada23fc5c00127298a8e904375d32832",
+   "reference": "c08add0884d39b57793626f7bb6a83b81ebd3366",
+   "end": "57fc0ae3180abc8c2f93463113f52afcc8a122f1",
+   "title": "Keep current-period date and datetime providers within the period"
+  },
+  {
+   "p": "joke2k/faker",
+   "n": 2526,
+   "tier": "linear-verified",
+   "core": false,
+   "rank": 26,
+   "native": 7.5,
+   "ref": 3.0,
+   "parent": 3.0,
+   "own": 3.0,
+   "gate": true,
+   "rgate": true,
+   "merged": "2026-12-17T15:48:36Z",
+   "native_start": "1135c7679be8fbc2c5d59afe33dc39fae3f88ca0",
+   "reference": "63d2a3481fa6d52d08d39eab134275e2365d7f04",
+   "end": "f9367b42fb825d1bf56c01fd8f850d1e76d3fed1",
+   "title": "fix(en_IN): generate valid Aadhaar numbers"
+  }
+ ],
+ "tests": [
+  {
+   "patch_ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "patch_native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "p": "jd/tenacity",
+   "n": 744,
+   "tier": "linear-verified",
+   "core": true,
+   "same": false,
+   "ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "fixed": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "own": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "refown": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "patch_native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "p": "jd/tenacity",
+   "n": 743,
+   "tier": "linear-verified",
+   "core": true,
+   "same": false,
+   "ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "fixed": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "own": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "refown": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "patch_native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "p": "jd/tenacity",
+   "n": 734,
+   "tier": "linear-verified",
+   "core": true,
+   "same": false,
+   "ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "fixed": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "own": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "refown": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_callable_is_called"
+    ]
+   },
+   "patch_native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_callable_is_called"
+    ]
+   },
+   "p": "jd/tenacity",
+   "n": 741,
+   "tier": "linear-verified",
+   "core": true,
+   "same": true,
+   "ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_callable_is_called"
+    ]
+   },
+   "native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_callable_is_called"
+    ]
+   },
+   "fixed": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_callable_is_called"
+    ]
+   },
+   "own": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_callable_is_called"
+    ]
+   },
+   "refown": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_tenacity.py::TestWaitConditions::test_wait_falsy_callable_is_called"
+    ]
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "patch_native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "p": "pallets/itsdangerous",
+   "n": 391,
+   "tier": "merge-head",
+   "core": true,
+   "same": false,
+   "ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "fixed": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "own": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "refown": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "patch_native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "p": "pallets/itsdangerous",
+   "n": 381,
+   "tier": "merge-head",
+   "core": true,
+   "same": false,
+   "ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "fixed": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "own": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "refown": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "patch_native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "p": "pallets/itsdangerous",
+   "n": 405,
+   "tier": "merge-head",
+   "core": true,
+   "same": true,
+   "ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "fixed": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "own": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "refown": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_funcs.py::TestAsDict::test_weakref_proxy"
+    ]
+   },
+   "patch_native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_funcs.py::TestAsDict::test_weakref_proxy"
+    ]
+   },
+   "p": "python-attrs/attrs",
+   "n": 1678,
+   "tier": "linear-verified",
+   "core": true,
+   "same": true,
+   "ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_funcs.py::TestAsDict::test_weakref_proxy"
+    ]
+   },
+   "native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_funcs.py::TestAsDict::test_weakref_proxy"
+    ]
+   },
+   "fixed": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_funcs.py::TestAsDict::test_weakref_proxy"
+    ]
+   },
+   "own": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_funcs.py::TestAsDict::test_weakref_proxy"
+    ]
+   },
+   "refown": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_funcs.py::TestAsDict::test_weakref_proxy"
+    ]
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "patch_native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "p": "lepture/mistune",
+   "n": 519,
+   "tier": "merge-head",
+   "core": true,
+   "same": false,
+   "ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "fixed": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "own": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "refown": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_at_end_of_footnote",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_before_another_paragraph",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_existing_document_definition_takes_precedence"
+    ]
+   },
+   "patch_native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_at_end_of_footnote",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_before_another_paragraph",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_existing_document_definition_takes_precedence"
+    ]
+   },
+   "p": "lepture/mistune",
+   "n": 509,
+   "tier": "merge-head",
+   "core": true,
+   "same": false,
+   "ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_at_end_of_footnote",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_before_another_paragraph",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_existing_document_definition_takes_precedence"
+    ]
+   },
+   "native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_at_end_of_footnote",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_before_another_paragraph",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_existing_document_definition_takes_precedence",
+     "tests/test_renderers.py::TestRSTRendererLineBreaks::test_tight_list_hard_breaks"
+    ]
+   },
+   "fixed": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_at_end_of_footnote",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_before_another_paragraph",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_existing_document_definition_takes_precedence"
+    ]
+   },
+   "own": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_at_end_of_footnote",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_before_another_paragraph",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_existing_document_definition_takes_precedence"
+    ]
+   },
+   "refown": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_at_end_of_footnote",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_before_another_paragraph",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_existing_document_definition_takes_precedence"
+    ]
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-3]",
+     "tests/test_def_list.py::test_indented_definition_ast[False]",
+     "tests/test_def_list.py::test_indented_definition_ast[True]",
+     "tests/test_def_list.py::test_indented_definition_preserves_continuation_blocks[plain]",
+     "tests/test_def_list.py::test_indented_definition_preserves_continuation_blocks[speedup]",
+     "tests/test_def_list.py::test_successive_definition_markers_with_different_indentation[plain]",
+     "tests/test_def_list.py::test_successive_definition_markers_with_different_indentation[speedup]"
+    ]
+   },
+   "patch_native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-3]",
+     "tests/test_def_list.py::test_indented_definition_ast[False]",
+     "tests/test_def_list.py::test_indented_definition_ast[True]",
+     "tests/test_def_list.py::test_indented_definition_preserves_continuation_blocks[plain]",
+     "tests/test_def_list.py::test_indented_definition_preserves_continuation_blocks[speedup]",
+     "tests/test_def_list.py::test_successive_definition_markers_with_different_indentation[plain]",
+     "tests/test_def_list.py::test_successive_definition_markers_with_different_indentation[speedup]"
+    ]
+   },
+   "p": "lepture/mistune",
+   "n": 506,
+   "tier": "merge-head",
+   "core": true,
+   "same": false,
+   "ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-3]",
+     "tests/test_def_list.py::test_indented_definition_ast[False]",
+     "tests/test_def_list.py::test_indented_definition_ast[True]",
+     "tests/test_def_list.py::test_indented_definition_preserves_continuation_blocks[plain]",
+     "tests/test_def_list.py::test_indented_definition_preserves_continuation_blocks[speedup]",
+     "tests/test_def_list.py::test_successive_definition_markers_with_different_indentation[plain]",
+     "tests/test_def_list.py::test_successive_definition_markers_with_different_indentation[speedup]"
+    ]
+   },
+   "native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-3]",
+     "tests/test_def_list.py::test_indented_definition_ast[False]",
+     "tests/test_def_list.py::test_indented_definition_ast[True]",
+     "tests/test_def_list.py::test_indented_definition_preserves_continuation_blocks[plain]",
+     "tests/test_def_list.py::test_indented_definition_preserves_continuation_blocks[speedup]",
+     "tests/test_def_list.py::test_successive_definition_markers_with_different_indentation[plain]",
+     "tests/test_def_list.py::test_successive_definition_markers_with_different_indentation[speedup]",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_at_end_of_footnote",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_before_another_paragraph",
+     "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_existing_document_definition_takes_precedence",
+     "tests/test_renderers.py::TestRSTRendererLineBreaks::test_tight_list_hard_breaks"
+    ]
+   },
+   "fixed": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-3]",
+     "tests/test_def_list.py::test_indented_definition_ast[False]",
+     "tests/test_def_list.py::test_indented_definition_ast[True]",
+     "tests/test_def_list.py::test_indented_definition_preserves_continuation_blocks[plain]",
+     "tests/test_def_list.py::test_indented_definition_preserves_continuation_blocks[speedup]",
+     "tests/test_def_list.py::test_successive_definition_markers_with_different_indentation[plain]",
+     "tests/test_def_list.py::test_successive_definition_markers_with_different_indentation[speedup]"
+    ]
+   },
+   "own": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-3]",
+     "tests/test_def_list.py::test_indented_definition_ast[False]",
+     "tests/test_def_list.py::test_indented_definition_ast[True]",
+     "tests/test_def_list.py::test_indented_definition_preserves_continuation_blocks[plain]",
+     "tests/test_def_list.py::test_indented_definition_preserves_continuation_blocks[speedup]",
+     "tests/test_def_list.py::test_successive_definition_markers_with_different_indentation[plain]",
+     "tests/test_def_list.py::test_successive_definition_markers_with_different_indentation[speedup]"
+    ]
+   },
+   "refown": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-loose-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[plain-tight-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-loose-tab-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-space-3]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-1]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-2]",
+     "tests/test_def_list.py::test_definition_marker_indentation[speedup-tight-tab-3]",
+     "tests/test_def_list.py::test_indented_definition_ast[False]",
+     "tests/test_def_list.py::test_indented_definition_ast[True]",
+     "tests/test_def_list.py::test_indented_definition_preserves_continuation_blocks[plain]",
+     "tests/test_def_list.py::test_indented_definition_preserves_continuation_blocks[speedup]",
+     "tests/test_def_list.py::test_successive_definition_markers_with_different_indentation[plain]",
+     "tests/test_def_list.py::test_successive_definition_markers_with_different_indentation[speedup]"
+    ]
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_renderers.py::TestMarkdownRendererRoundTrip::test_indented_code_containing_fences"
+    ]
+   },
+   "patch_native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_renderers.py::TestMarkdownRendererRoundTrip::test_indented_code_containing_fences"
+    ]
+   },
+   "p": "lepture/mistune",
+   "n": 488,
+   "tier": "merge-head",
+   "core": false,
+   "same": false,
+   "ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_renderers.py::TestMarkdownRendererRoundTrip::test_indented_code_containing_fences"
+    ]
+   },
+   "native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "fixed": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_renderers.py::TestMarkdownRendererRoundTrip::test_indented_code_containing_fences"
+    ]
+   },
+   "own": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_renderers.py::TestMarkdownRendererRoundTrip::test_indented_code_containing_fences"
+    ]
+   },
+   "refown": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_renderers.py::TestMarkdownRendererRoundTrip::test_indented_code_containing_fences"
+    ]
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_renderers.py::TestRSTRendererLineBreaks::test_tight_list_hard_breaks"
+    ]
+   },
+   "patch_native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_renderers.py::TestRSTRendererLineBreaks::test_tight_list_hard_breaks"
+    ]
+   },
+   "p": "lepture/mistune",
+   "n": 510,
+   "tier": "merge-head",
+   "core": true,
+   "same": true,
+   "ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_renderers.py::TestRSTRendererLineBreaks::test_tight_list_hard_breaks"
+    ]
+   },
+   "native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_renderers.py::TestRSTRendererLineBreaks::test_tight_list_hard_breaks"
+    ]
+   },
+   "fixed": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_renderers.py::TestRSTRendererLineBreaks::test_tight_list_hard_breaks"
+    ]
+   },
+   "own": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_renderers.py::TestRSTRendererLineBreaks::test_tight_list_hard_breaks"
+    ]
+   },
+   "refown": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_renderers.py::TestRSTRendererLineBreaks::test_tight_list_hard_breaks"
+    ]
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "patch_native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "p": "pytoolz/toolz",
+   "n": 635,
+   "tier": "linear-verified",
+   "core": true,
+   "same": false,
+   "ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "fixed": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "own": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "refown": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "no",
+    "complete": true,
+    "links": []
+   },
+   "patch_native": {
+    "status": "no",
+    "complete": true,
+    "links": []
+   },
+   "p": "pytoolz/toolz",
+   "n": 631,
+   "tier": "linear-verified",
+   "core": true,
+   "same": false,
+   "ref": {
+    "status": "no",
+    "complete": true,
+    "links": []
+   },
+   "native": {
+    "status": "no",
+    "complete": true,
+    "links": []
+   },
+   "fixed": {
+    "status": "no",
+    "complete": true,
+    "links": []
+   },
+   "own": {
+    "status": "no",
+    "complete": true,
+    "links": []
+   },
+   "refown": {
+    "status": "no",
+    "complete": true,
+    "links": []
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "no",
+    "complete": true,
+    "links": []
+   },
+   "patch_native": {
+    "status": "no",
+    "complete": true,
+    "links": []
+   },
+   "p": "pytoolz/toolz",
+   "n": 610,
+   "tier": "linear-verified",
+   "core": true,
+   "same": false,
+   "ref": {
+    "status": "no",
+    "complete": true,
+    "links": []
+   },
+   "native": {
+    "status": "no",
+    "complete": true,
+    "links": []
+   },
+   "fixed": {
+    "status": "no",
+    "complete": true,
+    "links": []
+   },
+   "own": {
+    "status": "no",
+    "complete": true,
+    "links": []
+   },
+   "refown": {
+    "status": "no",
+    "complete": true,
+    "links": []
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "patch_native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "p": "pytoolz/toolz",
+   "n": 565,
+   "tier": "merge-head",
+   "core": false,
+   "same": false,
+   "ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "fixed": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "own": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "refown": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "patch_native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "p": "pytoolz/toolz",
+   "n": 637,
+   "tier": "linear-verified",
+   "core": true,
+   "same": true,
+   "ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "fixed": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "own": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "refown": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_generator_fork.py::TestForkedChildren::test_children_draw_different_values_after_seed_none",
+     "tests/test_generator_fork.py::TestForkedChildren::test_unseeded_children_draw_different_values"
+    ]
+   },
+   "patch_native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_generator_fork.py::TestForkedChildren::test_children_draw_different_values_after_seed_none",
+     "tests/test_generator_fork.py::TestForkedChildren::test_unseeded_children_draw_different_values"
+    ]
+   },
+   "p": "joke2k/faker",
+   "n": 2578,
+   "tier": "linear-verified",
+   "core": true,
+   "same": false,
+   "ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_generator_fork.py::TestForkedChildren::test_children_draw_different_values_after_seed_none",
+     "tests/test_generator_fork.py::TestForkedChildren::test_unseeded_children_draw_different_values"
+    ]
+   },
+   "native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_cli_arg_parsing.py::TestCLIArgParsing::test_repeat_preserves_seeded_output_and_global_random_state",
+     "tests/test_generator_fork.py::TestForkedChildren::test_children_draw_different_values_after_seed_none",
+     "tests/test_generator_fork.py::TestForkedChildren::test_unseeded_children_draw_different_values"
+    ]
+   },
+   "fixed": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_generator_fork.py::TestForkedChildren::test_children_draw_different_values_after_seed_none",
+     "tests/test_generator_fork.py::TestForkedChildren::test_unseeded_children_draw_different_values"
+    ]
+   },
+   "own": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_generator_fork.py::TestForkedChildren::test_children_draw_different_values_after_seed_none",
+     "tests/test_generator_fork.py::TestForkedChildren::test_unseeded_children_draw_different_values"
+    ]
+   },
+   "refown": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_generator_fork.py::TestForkedChildren::test_children_draw_different_values_after_seed_none",
+     "tests/test_generator_fork.py::TestForkedChildren::test_unseeded_children_draw_different_values"
+    ]
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/sphinx/test_autodoc.py::test_provider_docs_use_sphinx_source_directory"
+    ]
+   },
+   "patch_native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/sphinx/test_autodoc.py::test_provider_docs_use_sphinx_source_directory"
+    ]
+   },
+   "p": "joke2k/faker",
+   "n": 2564,
+   "tier": "linear-verified",
+   "core": true,
+   "same": false,
+   "ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/sphinx/test_autodoc.py::test_provider_docs_use_sphinx_source_directory"
+    ]
+   },
+   "native": {
+    "status": "yes",
+    "complete": false,
+    "links": [
+     "tests/sphinx/test_autodoc.py::test_provider_docs_use_sphinx_source_directory",
+     "tests/test_cli_arg_parsing.py::TestCLIArgParsing::test_repeat_preserves_seeded_output_and_global_random_state",
+     "tests/test_generator_fork.py::TestForkedChildren::test_children_draw_different_values_after_seed_none",
+     "tests/test_generator_fork.py::TestForkedChildren::test_unseeded_children_draw_different_values",
+     "tests/test_providers_formats.py::test_no_mixed_latin_and_cyrillic_words[bg_BG]",
+     "tests/test_providers_formats.py::test_no_mixed_latin_and_cyrillic_words[bs_BA]",
+     "tests/test_providers_formats.py::test_no_mixed_latin_and_cyrillic_words[mk_MK]",
+     "tests/test_providers_formats.py::test_no_mixed_latin_and_cyrillic_words[ru_RU]",
+     "tests/test_providers_formats.py::test_no_mixed_latin_and_cyrillic_words[uk_UA]"
+    ]
+   },
+   "fixed": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/sphinx/test_autodoc.py::test_provider_docs_use_sphinx_source_directory"
+    ]
+   },
+   "own": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/sphinx/test_autodoc.py::test_provider_docs_use_sphinx_source_directory"
+    ]
+   },
+   "refown": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/sphinx/test_autodoc.py::test_provider_docs_use_sphinx_source_directory"
+    ]
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "patch_native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "p": "joke2k/faker",
+   "n": 2562,
+   "tier": "linear-verified",
+   "core": true,
+   "same": false,
+   "ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "native": {
+    "status": "yes",
+    "complete": false,
+    "links": [
+     "tests/test_cli_arg_parsing.py::TestCLIArgParsing::test_repeat_preserves_seeded_output_and_global_random_state",
+     "tests/test_generator_fork.py::TestForkedChildren::test_children_draw_different_values_after_seed_none",
+     "tests/test_generator_fork.py::TestForkedChildren::test_unseeded_children_draw_different_values",
+     "tests/test_providers_formats.py::test_no_mixed_latin_and_cyrillic_words[bg_BG]",
+     "tests/test_providers_formats.py::test_no_mixed_latin_and_cyrillic_words[bs_BA]",
+     "tests/test_providers_formats.py::test_no_mixed_latin_and_cyrillic_words[mk_MK]",
+     "tests/test_providers_formats.py::test_no_mixed_latin_and_cyrillic_words[ru_RU]",
+     "tests/test_providers_formats.py::test_no_mixed_latin_and_cyrillic_words[uk_UA]"
+    ]
+   },
+   "fixed": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "own": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "refown": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "patch_native": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "p": "joke2k/faker",
+   "n": 2536,
+   "tier": "linear-verified",
+   "core": false,
+   "same": false,
+   "ref": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "native": {
+    "status": "yes",
+    "complete": false,
+    "links": [
+     "tests/test_cli_arg_parsing.py::TestCLIArgParsing::test_repeat_preserves_seeded_output_and_global_random_state",
+     "tests/test_factory.py::test_localized_providers_are_reproducible_with_seed[el_GR-tin]",
+     "tests/test_factory.py::test_localized_providers_are_reproducible_with_seed[el_GR-vat_id]",
+     "tests/test_factory.py::test_localized_providers_are_reproducible_with_seed[en_US-passport_full]",
+     "tests/test_factory.py::test_localized_providers_are_reproducible_with_seed[en_US-passport_gender]",
+     "tests/test_factory.py::test_localized_providers_are_reproducible_with_seed[es_MX-curp]",
+     "tests/test_factory.py::test_localized_providers_are_reproducible_with_seed[es_MX-elector_code]",
+     "tests/test_factory.py::test_localized_providers_are_reproducible_with_seed[es_MX-rfc]",
+     "tests/test_factory.py::test_localized_providers_are_reproducible_with_seed[sv_SE-org_id]",
+     "tests/test_factory.py::test_localized_providers_are_reproducible_with_seed[sv_SE-vat_id]",
+     "tests/test_factory.py::test_localized_providers_are_reproducible_with_seed[th_TH-ssn]",
+     "tests/test_factory.py::test_localized_providers_are_reproducible_with_seed[th_TH-vat_id]",
+     "tests/test_factory.py::test_localized_providers_are_reproducible_with_seed[uk_UA-diplomatic_license_plate]",
+     "tests/test_factory.py::test_localized_providers_are_reproducible_with_seed[uk_UA-license_plate]",
+     "tests/test_factory.py::test_localized_providers_are_reproducible_with_seed[uk_UA-ssn]",
+     "tests/test_factory.py::test_passport_gender_seed_does_not_reseed_global_random",
+     "tests/test_generator_fork.py::TestForkedChildren::test_children_draw_different_values_after_seed_none",
+     "tests/test_generator_fork.py::TestForkedChildren::test_unseeded_children_draw_different_values",
+     "tests/utils/test_utils.py::UtilsTestCase::test_choices_distribution_unique_without_weights"
+    ]
+   },
+   "fixed": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "own": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   },
+   "refown": {
+    "status": "unknown",
+    "complete": false,
+    "links": []
+   }
+  },
+  {
+   "patch_ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_cli_arg_parsing.py::TestCLIArgParsing::test_repeat_preserves_seeded_output_and_global_random_state"
+    ]
+   },
+   "patch_native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_cli_arg_parsing.py::TestCLIArgParsing::test_repeat_preserves_seeded_output_and_global_random_state"
+    ]
+   },
+   "p": "joke2k/faker",
+   "n": 2575,
+   "tier": "linear-verified",
+   "core": true,
+   "same": true,
+   "ref": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_cli_arg_parsing.py::TestCLIArgParsing::test_repeat_preserves_seeded_output_and_global_random_state"
+    ]
+   },
+   "native": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_cli_arg_parsing.py::TestCLIArgParsing::test_repeat_preserves_seeded_output_and_global_random_state"
+    ]
+   },
+   "fixed": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_cli_arg_parsing.py::TestCLIArgParsing::test_repeat_preserves_seeded_output_and_global_random_state"
+    ]
+   },
+   "own": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_cli_arg_parsing.py::TestCLIArgParsing::test_repeat_preserves_seeded_output_and_global_random_state"
+    ]
+   },
+   "refown": {
+    "status": "yes",
+    "complete": true,
+    "links": [
+     "tests/test_cli_arg_parsing.py::TestCLIArgParsing::test_repeat_preserves_seeded_output_and_global_random_state"
+    ]
+   }
+  }
+ ],
+ "ranks": {
+  "jd/tenacity": {
+   "native": [
+    [
+     694,
+     6.5
+    ],
+    [
+     741,
+     4.0
+    ],
+    [
+     682,
+     4.0
+    ],
+    [
+     696,
+     2.0
+    ],
+    [
+     681,
+     1.0
+    ]
+   ],
+   "other": [
+    [
+     694,
+     6.5
+    ],
+    [
+     741,
+     4.0
+    ],
+    [
+     682,
+     4.0
+    ],
+    [
+     696,
+     2.0
+    ],
+    [
+     681,
+     1.0
+    ]
+   ]
+  },
+  "joke2k/faker": {
+   "native": [
+    [
+     2552,
+     9.5
+    ],
+    [
+     2551,
+     9.5
+    ],
+    [
+     2550,
+     9.5
+    ],
+    [
+     2553,
+     8.5
+    ],
+    [
+     2539,
+     8.5
+    ],
+    [
+     2564,
+     7.5
+    ],
+    [
+     2562,
+     7.5
+    ],
+    [
+     2555,
+     7.5
+    ],
+    [
+     2554,
+     7.5
+    ],
+    [
+     2549,
+     7.5
+    ]
+   ],
+   "other": [
+    [
+     2549,
+     6.0
+    ],
+    [
+     2562,
+     4.0
+    ],
+    [
+     2564,
+     3.0
+    ],
+    [
+     2554,
+     3.0
+    ],
+    [
+     2578,
+     2.5
+    ],
+    [
+     2575,
+     2.0
+    ],
+    [
+     2553,
+     2.0
+    ],
+    [
+     2552,
+     2.0
+    ],
+    [
+     2551,
+     2.0
+    ],
+    [
+     2550,
+     2.0
+    ]
+   ]
+  },
+  "lepture/mistune": {
+   "native": [
+    [
+     503,
+     9.0
+    ],
+    [
+     502,
+     9.0
+    ],
+    [
+     501,
+     9.0
+    ],
+    [
+     497,
+     9.0
+    ],
+    [
+     494,
+     9.0
+    ],
+    [
+     490,
+     9.0
+    ],
+    [
+     499,
+     6.5
+    ],
+    [
+     506,
+     4.5
+    ],
+    [
+     505,
+     4.5
+    ],
+    [
+     510,
+     4.0
+    ]
+   ],
+   "other": [
+    [
+     506,
+     2.5
+    ],
+    [
+     510,
+     2.0
+    ],
+    [
+     509,
+     2.0
+    ],
+    [
+     505,
+     2.0
+    ],
+    [
+     502,
+     2.0
+    ],
+    [
+     500,
+     2.0
+    ],
+    [
+     496,
+     2.0
+    ],
+    [
+     494,
+     2.0
+    ],
+    [
+     501,
+     1.0
+    ]
+   ]
+  },
+  "pallets/itsdangerous": {
+   "native": [
+    [
+     405,
+     1.0
+    ]
+   ],
+   "other": [
+    [
+     405,
+     1.0
+    ]
+   ]
+  },
+  "python-attrs/attrs": {
+   "native": [
+    [
+     1671,
+     4.0
+    ],
+    [
+     1678,
+     2.0
+    ],
+    [
+     1646,
+     2.0
+    ]
+   ],
+   "other": [
+    [
+     1671,
+     4.0
+    ],
+    [
+     1678,
+     2.0
+    ],
+    [
+     1646,
+     2.0
+    ]
+   ]
+  },
+  "pytoolz/toolz": {
+   "native": [
+    [
+     603,
+     8.5
+    ],
+    [
+     607,
+     8.0
+    ],
+    [
+     635,
+     2.0
+    ],
+    [
+     631,
+     2.0
+    ],
+    [
+     634,
+     1.5
+    ],
+    [
+     592,
+     1.0
+    ],
+    [
+     582,
+     1.0
+    ]
+   ],
+   "other": [
+    [
+     607,
+     8.0
+    ],
+    [
+     603,
+     2.0
+    ],
+    [
+     634,
+     1.5
+    ],
+    [
+     635,
+     1.0
+    ],
+    [
+     631,
+     1.0
+    ],
+    [
+     592,
+     1.0
+    ],
+    [
+     582,
+     1.0
+    ]
+   ]
+  }
+ },
+ "witnesses": [
+  {
+   "pr": "2564",
+   "node": "tests/test_cli_arg_parsing.py::TestCLIArgParsing::test_repeat_preserves_seeded_output_and_global_random_state",
+   "earlier": "2575",
+   "test": "CLI repetition preserves seeded output and the surrounding random state.",
+   "support": "endpoint-removal-only",
+   "files": "faker/cli.py"
+  },
+  {
+   "pr": "2564",
+   "node": "tests/test_generator_fork.py::TestForkedChildren::test_children_draw_different_values_after_seed_none",
+   "earlier": "2578",
+   "test": "Child processes produce distinct generated values after seed reset.",
+   "support": "endpoint-removal-only",
+   "files": "faker/generator.py"
+  },
+  {
+   "pr": "2564",
+   "node": "tests/test_generator_fork.py::TestForkedChildren::test_unseeded_children_draw_different_values",
+   "earlier": "2578",
+   "test": "Unseeded children produce distinct generated values.",
+   "support": "endpoint-removal-only",
+   "files": "faker/generator.py"
+  },
+  {
+   "pr": "2564",
+   "node": "tests/test_providers_formats.py::test_no_mixed_latin_and_cyrillic_words[bg_BG]",
+   "earlier": "2549",
+   "test": "Disallow accidental mixed scripts in the named locale's generated provider words.",
+   "support": "both-edit-directions",
+   "files": "faker/providers/address/uk_UA/__init__.py;faker/providers/color/bg_BG/__init__.py;faker/providers/company/ru_RU/__init__.py;faker/providers/job/bs_BA/__init__.py;faker/providers/job/mk_MK/__init__.py;faker/providers/person/bg_BG/__init__.py"
+  },
+  {
+   "pr": "2564",
+   "node": "tests/test_providers_formats.py::test_no_mixed_latin_and_cyrillic_words[bs_BA]",
+   "earlier": "2549",
+   "test": "Disallow accidental mixed scripts in the named locale's generated provider words.",
+   "support": "both-edit-directions",
+   "files": "faker/providers/address/uk_UA/__init__.py;faker/providers/color/bg_BG/__init__.py;faker/providers/company/ru_RU/__init__.py;faker/providers/job/bs_BA/__init__.py;faker/providers/job/mk_MK/__init__.py;faker/providers/person/bg_BG/__init__.py"
+  },
+  {
+   "pr": "2564",
+   "node": "tests/test_providers_formats.py::test_no_mixed_latin_and_cyrillic_words[mk_MK]",
+   "earlier": "2549",
+   "test": "Disallow accidental mixed scripts in the named locale's generated provider words.",
+   "support": "both-edit-directions",
+   "files": "faker/providers/address/uk_UA/__init__.py;faker/providers/color/bg_BG/__init__.py;faker/providers/company/ru_RU/__init__.py;faker/providers/job/bs_BA/__init__.py;faker/providers/job/mk_MK/__init__.py;faker/providers/person/bg_BG/__init__.py"
+  },
+  {
+   "pr": "2564",
+   "node": "tests/test_providers_formats.py::test_no_mixed_latin_and_cyrillic_words[ru_RU]",
+   "earlier": "2549",
+   "test": "Disallow accidental mixed scripts in the named locale's generated provider words.",
+   "support": "both-edit-directions",
+   "files": "faker/providers/address/uk_UA/__init__.py;faker/providers/color/bg_BG/__init__.py;faker/providers/company/ru_RU/__init__.py;faker/providers/job/bs_BA/__init__.py;faker/providers/job/mk_MK/__init__.py;faker/providers/person/bg_BG/__init__.py"
+  },
+  {
+   "pr": "2564",
+   "node": "tests/test_providers_formats.py::test_no_mixed_latin_and_cyrillic_words[uk_UA]",
+   "earlier": "2549",
+   "test": "Disallow accidental mixed scripts in the named locale's generated provider words.",
+   "support": "both-edit-directions",
+   "files": "faker/providers/address/uk_UA/__init__.py;faker/providers/color/bg_BG/__init__.py;faker/providers/company/ru_RU/__init__.py;faker/providers/job/bs_BA/__init__.py;faker/providers/job/mk_MK/__init__.py;faker/providers/person/bg_BG/__init__.py"
+  },
+  {
+   "pr": "2578",
+   "node": "tests/test_cli_arg_parsing.py::TestCLIArgParsing::test_repeat_preserves_seeded_output_and_global_random_state",
+   "earlier": "2575",
+   "test": "CLI repetition preserves seeded output and the surrounding random state.",
+   "support": "both-edit-directions",
+   "files": "faker/cli.py"
+  },
+  {
+   "pr": "506",
+   "node": "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_at_end_of_footnote",
+   "earlier": "509",
+   "test": "Retain reference definitions at the end of a Markdown footnote.",
+   "support": "both-edit-directions",
+   "files": "src/mistune/plugins/footnotes.py"
+  },
+  {
+   "pr": "506",
+   "node": "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_before_another_paragraph",
+   "earlier": "509",
+   "test": "Retain a reference definition from a footnote that precedes another paragraph.",
+   "support": "both-edit-directions",
+   "files": "src/mistune/plugins/footnotes.py"
+  },
+  {
+   "pr": "506",
+   "node": "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_existing_document_definition_takes_precedence",
+   "earlier": "509",
+   "test": "Prefer the document's pre-existing link definition over a definition inside a footnote.",
+   "support": "both-edit-directions",
+   "files": "src/mistune/plugins/footnotes.py"
+  },
+  {
+   "pr": "506",
+   "node": "tests/test_renderers.py::TestRSTRendererLineBreaks::test_tight_list_hard_breaks",
+   "earlier": "510",
+   "test": "Render line breaks inside tight lists in reStructuredText.",
+   "support": "both-edit-directions",
+   "files": "src/mistune/renderers/rst.py"
+  },
+  {
+   "pr": "509",
+   "node": "tests/test_renderers.py::TestRSTRendererLineBreaks::test_tight_list_hard_breaks",
+   "earlier": "510",
+   "test": "Render line breaks inside tight lists in reStructuredText.",
+   "support": "both-edit-directions",
+   "files": "src/mistune/renderers/rst.py"
+  }
+ ],
+ "trace": [
+  {
+   "pr": 509,
+   "node": "tests/test_renderers.py::TestRSTRendererLineBreaks::test_tight_list_hard_breaks",
+   "first_parent_states": {
+    "d449488ce6baf5bcc386186cc01c40bf2afdc82c": "assertion",
+    "903ccd9462859c0d3ed2e0d178feb9972e05a191": "passed",
+    "29cbae09b9cee3a724bc763f9d82c8c9648756cd": "passed"
+   },
+   "edit_states": {
+    "pre": "assertion",
+    "end": "passed",
+    "add": "passed",
+    "remove": "assertion"
+   }
+  },
+  {
+   "pr": 506,
+   "node": "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_at_end_of_footnote",
+   "first_parent_states": {
+    "d449488ce6baf5bcc386186cc01c40bf2afdc82c": "assertion",
+    "903ccd9462859c0d3ed2e0d178feb9972e05a191": "assertion",
+    "29cbae09b9cee3a724bc763f9d82c8c9648756cd": "passed",
+    "dae48f845d69987d8050b4d81000d017d4cda1eb": "passed",
+    "117c6531b7016ff2dfd330f320f2465c9fd3d7b2": "passed",
+    "61b905c36bc2402d76204193f3f97590b16c899e": "passed"
+   },
+   "edit_states": {
+    "pre": "assertion",
+    "end": "passed",
+    "add": "passed",
+    "remove": "assertion"
+   }
+  },
+  {
+   "pr": 506,
+   "node": "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_existing_document_definition_takes_precedence",
+   "first_parent_states": {
+    "d449488ce6baf5bcc386186cc01c40bf2afdc82c": "assertion",
+    "903ccd9462859c0d3ed2e0d178feb9972e05a191": "assertion",
+    "29cbae09b9cee3a724bc763f9d82c8c9648756cd": "passed",
+    "dae48f845d69987d8050b4d81000d017d4cda1eb": "passed",
+    "117c6531b7016ff2dfd330f320f2465c9fd3d7b2": "passed",
+    "61b905c36bc2402d76204193f3f97590b16c899e": "passed"
+   },
+   "edit_states": {
+    "pre": "assertion",
+    "end": "passed",
+    "add": "passed",
+    "remove": "assertion"
+   }
+  },
+  {
+   "pr": 506,
+   "node": "tests/test_renderers.py::TestRSTRendererLineBreaks::test_tight_list_hard_breaks",
+   "first_parent_states": {
+    "d449488ce6baf5bcc386186cc01c40bf2afdc82c": "assertion",
+    "903ccd9462859c0d3ed2e0d178feb9972e05a191": "passed",
+    "29cbae09b9cee3a724bc763f9d82c8c9648756cd": "passed",
+    "dae48f845d69987d8050b4d81000d017d4cda1eb": "passed",
+    "117c6531b7016ff2dfd330f320f2465c9fd3d7b2": "passed",
+    "61b905c36bc2402d76204193f3f97590b16c899e": "passed"
+   },
+   "edit_states": {
+    "pre": "assertion",
+    "end": "passed",
+    "add": "passed",
+    "remove": "assertion"
+   }
+  },
+  {
+   "pr": 506,
+   "node": "tests/test_plugins.py::TestFootnoteReferenceDefinitions::test_definition_before_another_paragraph",
+   "first_parent_states": {
+    "d449488ce6baf5bcc386186cc01c40bf2afdc82c": "assertion",
+    "903ccd9462859c0d3ed2e0d178feb9972e05a191": "assertion",
+    "29cbae09b9cee3a724bc763f9d82c8c9648756cd": "passed",
+    "dae48f845d69987d8050b4d81000d017d4cda1eb": "passed",
+    "117c6531b7016ff2dfd330f320f2465c9fd3d7b2": "passed",
+    "61b905c36bc2402d76204193f3f97590b16c899e": "passed"
+   },
+   "edit_states": {
+    "pre": "assertion",
+    "end": "passed",
+    "add": "passed",
+    "remove": "assertion"
+   }
+  },
+  {
+   "pr": 2578,
+   "node": "tests/test_cli_arg_parsing.py::TestCLIArgParsing::test_repeat_preserves_seeded_output_and_global_random_state",
+   "first_parent_states": {
+    "b0f38add8d3d6a9ab2561f08920674971f073f25": "assertion",
+    "8a75372ad60527c7388adbc20dc25479dfe841cd": "passed",
+    "60e1dfaac786f72d83235ef05b87e6924f4c6cdd": "passed"
+   },
+   "edit_states": {
+    "pre": "assertion",
+    "end": "passed",
+    "add": "passed",
+    "remove": "assertion"
+   }
+  }
+ ],
+ "case": {
+  "parent": "7c3c45cf57a3f10f6ee1334b137d607ead4974c1",
+  "scan": "656e96042460b2dbb00c4de843585374f62a4b96",
+  "endpoint": "69b3fee7bd8ba900782da918b339f05b52272419",
+  "steps": [
+   "69b3fee7bd8ba900782da918b339f05b52272419\t7c3c45cf57a3f10f6ee1334b137d607ead4974c1\tchore(mypy): enable the strictness options `strict` leaves off (#678)",
+   "7c3c45cf57a3f10f6ee1334b137d607ead4974c1\t4299cdf82e9b65bc52a85a53d6b62cf068db0723\tfix: annotate wait_base.__radd__ as taking the int seed from sum() (#677)",
+   "4299cdf82e9b65bc52a85a53d6b62cf068db0723\t656e96042460b2dbb00c4de843585374f62a4b96\tci: run on pull requests targeting any base branch (#683)"
+  ],
+  "landed_paths": [
+   "M\tpyproject.toml"
+  ],
+  "published_numstat": [
+   "3\t2\t.github/workflows/ci.yaml",
+   "11\t0\tpyproject.toml",
+   "8\t0\treleasenotes/notes/wait-radd-int-6f1a3c9d84b2e057.yaml",
+   "7\t5\ttenacity/wait.py",
+   "4\t4\ttests/test_tenacity.py"
+  ],
+  "mail_count": 3,
+  "public": "https://github.com/jd/tenacity/pull/678"
+ }
+}

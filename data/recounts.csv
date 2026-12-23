@@ -1,0 +1,13 @@
+task,cond,observed_pass,extra,missing,passed_match,F2P,P2P,Fpass,Ppass,extra_IDs
+776,gitrun/776-base-gold,93,0,0,True,17,76,17,76,
+776,gitrun/776-base-pr,77,0,16,False,17,76,1,76,
+776,gitrun/776-parent-pr,93,0,0,True,17,76,17,76,
+775,gitrun/775-base-gold,126,0,0,True,18,108,18,108,
+775,gitrun/775-base-pr,109,0,17,False,18,108,1,108,
+775,gitrun/775-parent-pr,126,0,0,True,18,108,18,108,
+443,gitrun/443-base-gold,353,0,0,True,4,349,4,349,
+443,gitrun/443-base-pr,352,0,1,False,4,349,3,349,
+443,gitrun/443-parent-pr,353,0,0,True,4,349,4,349,
+53,gitrun/53-base-gold,96,0,0,True,8,88,8,88,
+53,gitrun/53-base-pr,89,0,7,False,8,88,1,88,
+53,gitrun/53-parent-pr,96,0,0,True,8,88,8,88,

@@ -1,0 +1,14 @@
+task,same_after_trim,same_interface,label
+aio-libs__aiohttp-10551,0,1,B2
+aio-libs__aiohttp-5344,0,1,A
+aio-libs__aiohttp-7889,0,1,A
+aio-libs__aiohttp-7890,0,1,A
+aio-libs__aiohttp-8566,1,1,B5
+aio-libs__aiohttp-8929,1,1,A
+aio-libs__aiohttp-9237,0,1,B1
+aio-libs__aiohttp-9238,0,1,B1
+aio-libs__aiohttp-9309,1,1,A
+aio-libs__aiohttp-9319,1,1,A
+cloudpipe__cloudpickle-153,0,1,A
+dynaconf__dynaconf-1184,1,1,A
+enthought__traits-1115,0,1,B4

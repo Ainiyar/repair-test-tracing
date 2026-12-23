@@ -1,0 +1,45 @@
+task,prior,title,url
+aio-libs__aiohttp-10551,e507ba320ed22d4f8d44435264dd81a949f8e560,Bump identify from 2.6.8 to 2.6.9 (#10533),https://github.com/aio-libs/aiohttp/commit/e507ba320ed22d4f8d44435264dd81a949f8e560
+aio-libs__aiohttp-10551,55c5f1fc16e61f576f05d31c1f9bbd324943729c,Add benchmark for JSON post requests that check the content type (#10553),https://github.com/aio-libs/aiohttp/commit/55c5f1fc16e61f576f05d31c1f9bbd324943729c
+aio-libs__aiohttp-10551,44e669be1ab1a60c40183f92f172670d912cb834,Cache parsing of the content-type (#10552),https://github.com/aio-libs/aiohttp/commit/44e669be1ab1a60c40183f92f172670d912cb834
+aio-libs__aiohttp-10551,492f63dc252e76ce892e459081286fb46bde87cf,Fixed bug that lead to infinite wait for dns futures (#10529),https://github.com/aio-libs/aiohttp/commit/492f63dc252e76ce892e459081286fb46bde87cf
+aio-libs__aiohttp-10551,3b9bb1cd5677a8c8443d16184ed36856ae105cd7,Replace tcp_sockopts with socket_factory (#10534),https://github.com/aio-libs/aiohttp/commit/3b9bb1cd5677a8c8443d16184ed36856ae105cd7
+aio-libs__aiohttp-5344,0e8587c96543651585aa9dc44c6197dbc23de10d,Bump cfgv from 3.3.1 to 3.4.0 (#8884),https://github.com/aio-libs/aiohttp/commit/0e8587c96543651585aa9dc44c6197dbc23de10d
+aio-libs__aiohttp-5344,42ffeab0da5e773366d6c066ba80a4bcecbab089,Bump typer from 0.9.0 to 0.12.5 (#8885),https://github.com/aio-libs/aiohttp/commit/42ffeab0da5e773366d6c066ba80a4bcecbab089
+aio-libs__aiohttp-5344,a1955dbf5bcfde48e2901bd7ec63f3b93cd83193,Bump typing-extensions from 4.10.0 to 4.12.2 (#8886),https://github.com/aio-libs/aiohttp/commit/a1955dbf5bcfde48e2901bd7ec63f3b93cd83193
+aio-libs__aiohttp-5344,fa1261dfd3f347853a21a58a478eac4ddaa367d5,Bump click from 8.1.6 to 8.1.7 (#8887),https://github.com/aio-libs/aiohttp/commit/fa1261dfd3f347853a21a58a478eac4ddaa367d5
+aio-libs__aiohttp-7889,6dd0122417f00ed4b2b353226a1b164b6463a245,Update dependabot.yml (#7888),https://github.com/aio-libs/aiohttp/commit/6dd0122417f00ed4b2b353226a1b164b6463a245
+aio-libs__aiohttp-7890,fc9e7a2ca2d5530a3b7e7348b27c229cd61c38f5,Update dependabot.yml (#7884),https://github.com/aio-libs/aiohttp/commit/fc9e7a2ca2d5530a3b7e7348b27c229cd61c38f5
+aio-libs__aiohttp-8566,be694a80d2a9d325b96c30b51d696c5c2333632f,Bump aiohappyeyeballs from 2.3.2 to 2.3.4 (#8571),https://github.com/aio-libs/aiohttp/commit/be694a80d2a9d325b96c30b51d696c5c2333632f
+aio-libs__aiohttp-8566,4140b0eda3658a3f6bd5a9479553aae4a0c14bb8,Fix WebSocket server heartbeat timeout logic (#8546),https://github.com/aio-libs/aiohttp/commit/4140b0eda3658a3f6bd5a9479553aae4a0c14bb8
+aio-libs__aiohttp-8566,e48acaf7dd689dfb8f8f424257e463fdd0cec86a,Add followup changelog message for #5278 (#8558),https://github.com/aio-libs/aiohttp/commit/e48acaf7dd689dfb8f8f424257e463fdd0cec86a
+aio-libs__aiohttp-8929,1575360ef32b5ad63d3d6822fc790a8b084cb0d3,Fix limit docs (#8930),https://github.com/aio-libs/aiohttp/commit/1575360ef32b5ad63d3d6822fc790a8b084cb0d3
+aio-libs__aiohttp-8929,daf899fc07b5b754396944286f14cfe66db28c83,Bump setuptools from 73.0.1 to 74.0.0 (#8921),https://github.com/aio-libs/aiohttp/commit/daf899fc07b5b754396944286f14cfe66db28c83
+aio-libs__aiohttp-9237,a3699f1059a9e76e4ba0ed81794063fb3cb47b4d,[PR #9221/e079c413 backport][3.10] Small cleanups to cookiejar (#9227),https://github.com/aio-libs/aiohttp/commit/a3699f1059a9e76e4ba0ed81794063fb3cb47b4d
+aio-libs__aiohttp-9237,16b4bc4e081d19a6d6ee14850ce38576d8fdef03,[PR #8983/ceb7ae51 backport][3.10] Add more info to add_static() warning (#9229),https://github.com/aio-libs/aiohttp/commit/16b4bc4e081d19a6d6ee14850ce38576d8fdef03
+aio-libs__aiohttp-9237,febf52528877c88df7db5fbfc53bf581dff05772,[PR #9200/42930b0 backport][3.10] Improve middleware performance (#9231),https://github.com/aio-libs/aiohttp/commit/febf52528877c88df7db5fbfc53bf581dff05772
+aio-libs__aiohttp-9237,d8c040e72adfcb9e37c154f59e77ff485e75eee0,[PR #9018/63813fe backport][3.10] Reject data after close message (#9235),https://github.com/aio-libs/aiohttp/commit/d8c040e72adfcb9e37c154f59e77ff485e75eee0
+aio-libs__aiohttp-9238,d0a55c28cc55be94b74d51b6660e7bd59a12f10e,[PR #9221/e079c413 backport][3.11] Small cleanups to cookiejar (#9228),https://github.com/aio-libs/aiohttp/commit/d0a55c28cc55be94b74d51b6660e7bd59a12f10e
+aio-libs__aiohttp-9238,75459a5ac68947b48c8782a91d0a6a6cc6438d87,[PR #8983/ceb7ae51 backport][3.11] Add more info to add_static() warning (#9230),https://github.com/aio-libs/aiohttp/commit/75459a5ac68947b48c8782a91d0a6a6cc6438d87
+aio-libs__aiohttp-9238,066e69a8eba6e0b2777099824bb4146d7dc6ea09,[PR #9200/42930b0 backport][3.11] Improve middleware performance (#9232),https://github.com/aio-libs/aiohttp/commit/066e69a8eba6e0b2777099824bb4146d7dc6ea09
+aio-libs__aiohttp-9238,871fedcb014c0e568f4eed3ef5c74ae94c59c936,[PR #9033/d0e60d5 backport][3.11] Don't listen on TCP when only path is passed (#9233),https://github.com/aio-libs/aiohttp/commit/871fedcb014c0e568f4eed3ef5c74ae94c59c936
+aio-libs__aiohttp-9238,d2b52d7c32a744379438c466e68ad2cb471deeba,[PR #9018/63813fe backport][3.11] Reject data after close message (#9236),https://github.com/aio-libs/aiohttp/commit/d2b52d7c32a744379438c466e68ad2cb471deeba
+aio-libs__aiohttp-9309,9b33c814ed28d16e191bd1003e86dcf1435ab1dd,Increase minimum yarl requirement to 1.13.0 (#9305),https://github.com/aio-libs/aiohttp/commit/9b33c814ed28d16e191bd1003e86dcf1435ab1dd
+aio-libs__aiohttp-9309,7d1056b3ca5552621d562ac23df08ea564de7071,Replace aioredis with valkey in examples (#9312),https://github.com/aio-libs/aiohttp/commit/7d1056b3ca5552621d562ac23df08ea564de7071
+aio-libs__aiohttp-9309,c240b52de0505759aa13f2870feb7380d3b50a56,Replace code that can now be handled by yarl (#9301),https://github.com/aio-libs/aiohttp/commit/c240b52de0505759aa13f2870feb7380d3b50a56
+aio-libs__aiohttp-9309,970c5d9d84afc8fb762ff04940b5e25449a1f6ae,add proxy and proxy_auth varriables to ClientSession.__init__ (#9207),https://github.com/aio-libs/aiohttp/commit/970c5d9d84afc8fb762ff04940b5e25449a1f6ae
+aio-libs__aiohttp-9309,c2eb67e6956795d8513c577ef90746c6e629f202,Remove yarl back-compat shims for yarl older than 1.13.0 (#9316),https://github.com/aio-libs/aiohttp/commit/c2eb67e6956795d8513c577ef90746c6e629f202
+aio-libs__aiohttp-9319,74fd3e546f40787eafb47315ead6755e64d7d1ef,Remove yarl back-compat shims for yarl older than 1.13.0 (#9316) (#9317),https://github.com/aio-libs/aiohttp/commit/74fd3e546f40787eafb47315ead6755e64d7d1ef
+cloudpipe__cloudpickle-153,93baf9dbdc1bc1ce593ce03a6405e8d9fe8faac5,More robust non-regression test,https://github.com/cloudpipe/cloudpickle/commit/93baf9dbdc1bc1ce593ce03a6405e8d9fe8faac5
+cloudpipe__cloudpickle-153,6c0985b8e01651898f0e7f9d8f357cb155259a03,Use __file__ as reference instead of os.getcwd(),https://github.com/cloudpipe/cloudpickle/commit/6c0985b8e01651898f0e7f9d8f357cb155259a03
+cloudpipe__cloudpickle-153,a69f22dccc385b262d5fe5344410238cf6de65d0,Nicer indentation handling for inline code snippet,https://github.com/cloudpipe/cloudpickle/commit/a69f22dccc385b262d5fe5344410238cf6de65d0
+cloudpipe__cloudpickle-153,b17d556b56ea1df913fab0084ec4577edf8a538a,cleanup,https://github.com/cloudpipe/cloudpickle/commit/b17d556b56ea1df913fab0084ec4577edf8a538a
+cloudpipe__cloudpickle-153,98855d2bf8f1f7011e47ba41f86485b0d76370c6,More comprehensive interactive function tests,https://github.com/cloudpipe/cloudpickle/commit/98855d2bf8f1f7011e47ba41f86485b0d76370c6
+cloudpipe__cloudpickle-153,c05c7bd63ad5a34d2787fae6824e5afb6d3b9759,Fix interactive function pickling,https://github.com/cloudpipe/cloudpickle/commit/c05c7bd63ad5a34d2787fae6824e5afb6d3b9759
+cloudpipe__cloudpickle-153,e87994d5dc93b5611c9b24c26778278ee7ae1edb,Simpler fix,https://github.com/cloudpipe/cloudpickle/commit/e87994d5dc93b5611c9b24c26778278ee7ae1edb
+cloudpipe__cloudpickle-153,911959d487eaec408528e1cd0781814f3d4cc951,Further simplification of save_global,https://github.com/cloudpipe/cloudpickle/commit/911959d487eaec408528e1cd0781814f3d4cc951
+cloudpipe__cloudpickle-153,37f20110c81103fdc8bb949b79ae1e1b193c8e7c,Add entry to CHANGES.md,https://github.com/cloudpipe/cloudpickle/commit/37f20110c81103fdc8bb949b79ae1e1b193c8e7c
+cloudpipe__cloudpickle-153,f2f153b8a72dce5535867b7fb82c47669da15618,"Revert ""Further simplification of save_global""",https://github.com/cloudpipe/cloudpickle/commit/f2f153b8a72dce5535867b7fb82c47669da15618
+cloudpipe__cloudpickle-153,216e8413a323585c8e804cd455e169365187822a,Fix few missed corrections,https://github.com/cloudpipe/cloudpickle/commit/216e8413a323585c8e804cd455e169365187822a
+enthought__traits-1115,8048053bbf3398ef8ee0e0c764e292ec5b215698,Add Union to the Predefined trait types table (#1116),https://github.com/enthought/traits/commit/8048053bbf3398ef8ee0e0c764e292ec5b215698
+enthought__traits-1115,6edce11ef850a3dafd6b4b470450a096e0a446f1,Attach generated default method to mapped trait (#1091),https://github.com/enthought/traits/commit/6edce11ef850a3dafd6b4b470450a096e0a446f1

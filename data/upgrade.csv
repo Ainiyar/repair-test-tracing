@@ -1,0 +1,7 @@
+id,same_base,same_patch,same_tests,same_prompt,F,P,equalF,equalP
+sdispater__pendulum-775,True,False,False,False,1,94,False,False
+sdispater__pendulum-776,True,False,False,False,1,25,False,False
+py-pdf__pypdf2-1316,True,False,False,False,1,64,False,True
+pycqa__docformatter-53,True,False,False,False,1,91,False,False
+robotpy__cxxheaderparser-56,True,True,False,False,3,69,False,False
+roskakori__pygount-203,True,True,False,False,2,74,False,False

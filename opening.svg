@@ -1,0 +1,309 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="446.4pt" height="176pt" viewBox="0 0 446.4 176" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-23T07:46:43.557070</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.5.1, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 176 
+L 446.4 176 
+L 446.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 193.173094 76.4 
+L 263.235874 76.4 
+L 263.235874 91.6 
+L 193.173094 91.6 
+z
+" clip-path="url(#p69db05f4ad)" style="fill: #ffebdd"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 269.241256 76.4 
+L 339.304036 76.4 
+L 339.304036 91.6 
+L 269.241256 91.6 
+z
+" clip-path="url(#p69db05f4ad)" style="fill: #ffebdd"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 193.173094 100.4 
+L 263.235874 100.4 
+L 263.235874 115.6 
+L 193.173094 115.6 
+z
+" clip-path="url(#p69db05f4ad)" style="fill: #e6f1f6"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 269.241256 100.4 
+L 339.304036 100.4 
+L 339.304036 115.6 
+L 269.241256 115.6 
+z
+" clip-path="url(#p69db05f4ad)" style="fill: #ffebdd"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 193.173094 124.4 
+L 263.235874 124.4 
+L 263.235874 139.6 
+L 193.173094 139.6 
+z
+" clip-path="url(#p69db05f4ad)" style="fill: #ffebdd"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 269.241256 124.4 
+L 339.304036 124.4 
+L 339.304036 139.6 
+L 269.241256 139.6 
+z
+" clip-path="url(#p69db05f4ad)" style="fill: #e6f1f6"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 193.173094 148.4 
+L 263.235874 148.4 
+L 263.235874 163.6 
+L 193.173094 163.6 
+z
+" clip-path="url(#p69db05f4ad)" style="fill: #e6f1f6"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 269.241256 148.4 
+L 339.304036 148.4 
+L 339.304036 163.6 
+L 269.241256 163.6 
+z
+" clip-path="url(#p69db05f4ad)" style="fill: #e6f1f6"/>
+   </g>
+   <g id="line2d_1">
+    <defs>
+     <path id="m174f6a20c4" d="M 0 3 
+C 0.795609 3 1.55874 2.683901 2.12132 2.12132 
+C 2.683901 1.55874 3 0.795609 3 0 
+C 3 -0.795609 2.683901 -1.55874 2.12132 -2.12132 
+C 1.55874 -2.683901 0.795609 -3 0 -3 
+C -0.795609 -3 -1.55874 -2.683901 -2.12132 -2.12132 
+C -2.683901 -1.55874 -3 -0.795609 -3 0 
+C -3 0.795609 -2.683901 1.55874 -2.12132 2.12132 
+C -1.55874 2.683901 -0.795609 3 0 3 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p69db05f4ad)">
+     <use xlink:href="#m174f6a20c4" x="34.030493" y="37" style="fill: #176188"/>
+    </g>
+   </g>
+   <g id="line2d_2">
+    <g clip-path="url(#p69db05f4ad)">
+     <use xlink:href="#m174f6a20c4" x="223.2" y="37" style="fill: #176188"/>
+    </g>
+   </g>
+   <g id="line2d_3">
+    <g clip-path="url(#p69db05f4ad)">
+     <use xlink:href="#m174f6a20c4" x="403.361435" y="37" style="fill: #176188"/>
+    </g>
+   </g>
+   <g id="line2d_4">
+    <path d="M 1.000897 47 
+L 445.399103 47 
+" clip-path="url(#p69db05f4ad)" style="fill: none; stroke: #bdcbd1; stroke-width: 0.75"/>
+   </g>
+   <g id="line2d_5">
+    <defs>
+     <path id="m6033620a3b" d="M -6.5 6.5 
+L 6.5 6.5 
+L 6.5 -6.5 
+L -6.5 -6.5 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p69db05f4ad)">
+     <use xlink:href="#m6033620a3b" x="425.381166" y="84" style="fill: #ae4215"/>
+    </g>
+   </g>
+   <g id="line2d_6">
+    <g clip-path="url(#p69db05f4ad)">
+     <use xlink:href="#m6033620a3b" x="425.381166" y="108" style="fill: #ae4215"/>
+    </g>
+   </g>
+   <g id="line2d_7">
+    <g clip-path="url(#p69db05f4ad)">
+     <use xlink:href="#m6033620a3b" x="425.381166" y="132" style="fill: #ae4215"/>
+    </g>
+   </g>
+   <g id="line2d_8">
+    <defs>
+     <path id="m0203a775c8" d="M 0 6.5 
+C 1.72382 6.5 3.377269 5.815119 4.596194 4.596194 
+C 5.815119 3.377269 6.5 1.72382 6.5 0 
+C 6.5 -1.72382 5.815119 -3.377269 4.596194 -4.596194 
+C 3.377269 -5.815119 1.72382 -6.5 0 -6.5 
+C -1.72382 -6.5 -3.377269 -5.815119 -4.596194 -4.596194 
+C -5.815119 -3.377269 -6.5 -1.72382 -6.5 0 
+C -6.5 1.72382 -5.815119 3.377269 -4.596194 4.596194 
+C -3.377269 5.815119 -1.72382 6.5 0 6.5 
+z
+"/>
+    </defs>
+    <g clip-path="url(#p69db05f4ad)">
+     <use xlink:href="#m0203a775c8" x="425.381166" y="156" style="fill: #176188"/>
+    </g>
+   </g>
+   <g id="line2d_9">
+    <path d="M 1.000897 171 
+L 445.399103 171 
+" clip-path="url(#p69db05f4ad)" style="fill: none; stroke: #bdcbd1; stroke-width: 0.75"/>
+   </g>
+   <g id="text_1">
+    <text style="fill: #122d42; font: 700 8.8px 'DejaVu Sans'; text-anchor: start" x="3.002691" y="12.42825" transform="rotate(-0, 3.002691, 12.42825)">Released base</text>
+   </g>
+   <g id="text_2">
+    <text style="fill: #122d42; font: 700 8.8px 'DejaVu Sans'; text-anchor: start" x="179.160538" y="12.393875" transform="rotate(-0, 179.160538, 12.393875)">Integration parent</text>
+   </g>
+   <g id="text_3">
+    <text style="fill: #122d42; font: 700 8.8px 'DejaVu Sans'; text-anchor: start" x="377.338117" y="12.393875" transform="rotate(-0, 377.338117, 12.393875)">Landing</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 40.032637 37 
+Q 128.115009 37 215.079348 37 
+" style="fill: none; stroke: #425c6a; stroke-linecap: round"/>
+    <path d="M 211.479348 35.2 
+L 215.079348 37 
+L 211.479348 38.8 
+L 211.479348 35.2 
+z
+" style="fill: #425c6a; stroke: #425c6a; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="fill: #425c6a; font: 8.35px 'DejaVu Sans'; text-anchor: middle" x="128.615247" y="29.304078" transform="rotate(-0, 128.615247, 29.304078)">Support interactive classes</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 229.201456 37 
+Q 312.779024 37 395.238558 37 
+" style="fill: none; stroke: #425c6a; stroke-linecap: round"/>
+    <path d="M 391.638558 35.2 
+L 395.238558 37 
+L 391.638558 38.8 
+L 391.638558 35.2 
+z
+" style="fill: #425c6a; stroke: #425c6a; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="fill: #425c6a; font: 8.35px 'DejaVu Sans'; text-anchor: middle" x="313.280717" y="29.304078" transform="rotate(-0, 313.280717, 29.304078)">Re-raise the exception</text>
+   </g>
+   <g id="text_6">
+    <text style="fill: #122d42; font: 700 8.6px 'DejaVu Sans'; text-anchor: start" x="1.000897" y="64.373063" transform="rotate(-0, 1.000897, 64.373063)">Edits at the base</text>
+   </g>
+   <g id="text_7">
+    <text style="fill: #122d42; font: 700 8.4px 'DejaVu Sans'; text-anchor: middle" x="142.127354" y="64.317875" transform="rotate(-0, 142.127354, 64.317875)">User example</text>
+   </g>
+   <g id="text_8">
+    <text style="fill: #122d42; font: 700 8.4px 'DejaVu Sans'; text-anchor: middle" x="228.204484" y="64.317875" transform="rotate(-0, 228.204484, 64.317875)">Re-raise test</text>
+   </g>
+   <g id="text_9">
+    <text style="fill: #122d42; font: 700 8.4px 'DejaVu Sans'; text-anchor: middle" x="304.272646" y="64.317875" transform="rotate(-0, 304.272646, 64.317875)">Round trip</text>
+   </g>
+   <g id="text_10">
+    <text style="fill: #122d42; font: 700 8.4px 'DejaVu Sans'; text-anchor: middle" x="368.330045" y="64.317875" transform="rotate(-0, 368.330045, 64.317875)">Passed</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #122d42; font: 700 8.4px 'DejaVu Sans'; text-anchor: middle" x="425.381166" y="64.317875" transform="rotate(-0, 425.381166, 64.317875)">Score</text>
+   </g>
+   <g id="text_12">
+    <text style="fill: #122d42; font: 8.65px 'DejaVu Sans'; text-anchor: start" x="1.000897" y="86.386859" transform="rotate(-0, 1.000897, 86.386859)">Neither</text>
+   </g>
+   <g id="text_13">
+    <text style="fill: #425c6a; font: 8.55px 'DejaVu Sans'; text-anchor: middle" x="142.127354" y="86.359266" transform="rotate(-0, 142.127354, 86.359266)">Two bytes</text>
+   </g>
+   <g id="text_14">
+    <text style="fill: #ae4215; font: 700 8.55px 'DejaVu Sans'; text-anchor: middle" x="228.204484" y="86.359266" transform="rotate(-0, 228.204484, 86.359266)">Fail</text>
+   </g>
+   <g id="text_15">
+    <text style="fill: #ae4215; font: 700 8.55px 'DejaVu Sans'; text-anchor: middle" x="304.272646" y="86.359266" transform="rotate(-0, 304.272646, 86.359266)">Fail</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #122d42; font: 700 8.95px 'DejaVu Sans'; text-anchor: middle" x="368.330045" y="86.469641" transform="rotate(-0, 368.330045, 86.469641)">43/45</text>
+   </g>
+   <g id="text_17">
+    <text style="fill: #ffffff; font: 700 8.8px 'DejaVu Sans'; text-anchor: middle" x="425.381166" y="86.42825" transform="rotate(-0, 425.381166, 86.42825)">0</text>
+   </g>
+   <g id="text_18">
+    <text style="fill: #122d42; font: 700 8.65px 'DejaVu Sans'; text-anchor: start" x="1.000897" y="110.35307" transform="rotate(-0, 1.000897, 110.35307)">Exception only</text>
+   </g>
+   <g id="text_19">
+    <text style="fill: #122d42; font: 8.55px 'DejaVu Sans'; text-anchor: middle" x="142.127354" y="110.359266" transform="rotate(-0, 142.127354, 110.359266)">Raises error</text>
+   </g>
+   <g id="text_20">
+    <text style="fill: #176188; font: 700 8.55px 'DejaVu Sans'; text-anchor: middle" x="228.204484" y="110.359266" transform="rotate(-0, 228.204484, 110.359266)">Pass</text>
+   </g>
+   <g id="text_21">
+    <text style="fill: #ae4215; font: 700 8.55px 'DejaVu Sans'; text-anchor: middle" x="304.272646" y="110.359266" transform="rotate(-0, 304.272646, 110.359266)">Fail</text>
+   </g>
+   <g id="text_22">
+    <text style="fill: #122d42; font: 700 8.95px 'DejaVu Sans'; text-anchor: middle" x="368.330045" y="110.469641" transform="rotate(-0, 368.330045, 110.469641)">44/45</text>
+   </g>
+   <g id="text_23">
+    <text style="fill: #ffffff; font: 700 8.8px 'DejaVu Sans'; text-anchor: middle" x="425.381166" y="110.42825" transform="rotate(-0, 425.381166, 110.42825)">0</text>
+   </g>
+   <g id="text_24">
+    <text style="fill: #122d42; font: 8.65px 'DejaVu Sans'; text-anchor: start" x="1.000897" y="134.386859" transform="rotate(-0, 1.000897, 134.386859)">Earlier edits only</text>
+   </g>
+   <g id="text_25">
+    <text style="fill: #425c6a; font: 8.55px 'DejaVu Sans'; text-anchor: middle" x="142.127354" y="134.359266" transform="rotate(-0, 142.127354, 134.359266)">Two bytes</text>
+   </g>
+   <g id="text_26">
+    <text style="fill: #ae4215; font: 700 8.55px 'DejaVu Sans'; text-anchor: middle" x="228.204484" y="134.359266" transform="rotate(-0, 228.204484, 134.359266)">Fail</text>
+   </g>
+   <g id="text_27">
+    <text style="fill: #176188; font: 700 8.55px 'DejaVu Sans'; text-anchor: middle" x="304.272646" y="134.359266" transform="rotate(-0, 304.272646, 134.359266)">Pass</text>
+   </g>
+   <g id="text_28">
+    <text style="fill: #122d42; font: 700 8.95px 'DejaVu Sans'; text-anchor: middle" x="368.330045" y="134.469641" transform="rotate(-0, 368.330045, 134.469641)">44/45</text>
+   </g>
+   <g id="text_29">
+    <text style="fill: #ffffff; font: 700 8.8px 'DejaVu Sans'; text-anchor: middle" x="425.381166" y="134.42825" transform="rotate(-0, 425.381166, 134.42825)">0</text>
+   </g>
+   <g id="text_30">
+    <text style="fill: #122d42; font: 8.65px 'DejaVu Sans'; text-anchor: start" x="1.000897" y="158.386859" transform="rotate(-0, 1.000897, 158.386859)">Both</text>
+   </g>
+   <g id="text_31">
+    <text style="fill: #122d42; font: 8.55px 'DejaVu Sans'; text-anchor: middle" x="142.127354" y="158.359266" transform="rotate(-0, 142.127354, 158.359266)">Raises error</text>
+   </g>
+   <g id="text_32">
+    <text style="fill: #176188; font: 700 8.55px 'DejaVu Sans'; text-anchor: middle" x="228.204484" y="158.359266" transform="rotate(-0, 228.204484, 158.359266)">Pass</text>
+   </g>
+   <g id="text_33">
+    <text style="fill: #176188; font: 700 8.55px 'DejaVu Sans'; text-anchor: middle" x="304.272646" y="158.359266" transform="rotate(-0, 304.272646, 158.359266)">Pass</text>
+   </g>
+   <g id="text_34">
+    <text style="fill: #122d42; font: 700 8.95px 'DejaVu Sans'; text-anchor: middle" x="368.330045" y="158.469641" transform="rotate(-0, 368.330045, 158.469641)">45/45</text>
+   </g>
+   <g id="text_35">
+    <text style="fill: #ffffff; font: 700 8.8px 'DejaVu Sans'; text-anchor: middle" x="425.381166" y="158.42825" transform="rotate(-0, 425.381166, 158.42825)">1</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p69db05f4ad">
+   <rect x="0" y="0" width="446.4" height="176"/>
+  </clipPath>
+ </defs>
+</svg>

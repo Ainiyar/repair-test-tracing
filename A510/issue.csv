@@ -1,0 +1,17 @@
+arm,repeat,rc,output
+B,1,0,returned 8002 | disassembly pickle exhausted before seeing STOP
+P,1,0,raised RuntimeError Synchronized objects should only be shared between processes through inheritance
+Q,1,0,returned 8002 | disassembly pickle exhausted before seeing STOP
+PQ,1,0,raised RuntimeError Synchronized objects should only be shared between processes through inheritance
+H,1,0,returned 8002 | disassembly pickle exhausted before seeing STOP
+HP,1,0,raised RuntimeError Synchronized objects should only be shared between processes through inheritance
+M,1,0,raised RuntimeError Synchronized objects should only be shared between processes through inheritance
+G,1,0,raised RuntimeError Synchronized objects should only be shared between processes through inheritance
+B,2,0,returned 8002 | disassembly pickle exhausted before seeing STOP
+P,2,0,raised RuntimeError Synchronized objects should only be shared between processes through inheritance
+Q,2,0,returned 8002 | disassembly pickle exhausted before seeing STOP
+PQ,2,0,raised RuntimeError Synchronized objects should only be shared between processes through inheritance
+H,2,0,returned 8002 | disassembly pickle exhausted before seeing STOP
+HP,2,0,raised RuntimeError Synchronized objects should only be shared between processes through inheritance
+M,2,0,raised RuntimeError Synchronized objects should only be shared between processes through inheritance
+G,2,0,raised RuntimeError Synchronized objects should only be shared between processes through inheritance

@@ -1,0 +1,66 @@
+{
+ "instance_id": "cloudpipe__cloudpickle-153",
+ "FAIL_TO_PASS": [
+  "tests/cloudpickle_test.py::CloudPickleTest::test_interactively_defined_function",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_pickle_reraise"
+ ],
+ "PASS_TO_PASS": [
+  "tests/cloudpickle_test.py::CloudPickleTest::test_Ellipsis",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_NotImplemented",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_attrgetter",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_buffer",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_function_without_module",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_builtin_type__new__",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_cell_manipulation",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_classmethod",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_closure_none_is_preserved",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_cycle_in_classdict_globals",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_dynamic_module",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_dynamically_generated_class_that_uses_super",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_empty_cell_preserved",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_extended_arg",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_find_module",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_func_globals",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_function_module_name",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_function_qualname",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_generator",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_ignoring_whichmodule_exception",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_import",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_instancemethods_without_self",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_itemgetter",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_lambda",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_load_namespace",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_loads_namespace",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_locally_defined_function_and_class",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_logger",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_memoryview",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_method_descriptors",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_module",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_multiprocess",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_namedtuple",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_nested_lambdas",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_partial",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_pickling_file_handles",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_recursive_closure",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_save_unsupported",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_submodule",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_submodule_closure",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_ufunc",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_unhashable_closure",
+  "tests/cloudpickle_test.py::CloudPickleTest::test_weakset_identity_preservation"
+ ],
+ "repo": "cloudpipe/cloudpickle",
+ "base_commit": "22af562e30aabf90c8947dd3db4c146805e76ff3",
+ "problem_statement": "34cc6676cfac6837196cd29578395c0ac6ceda67a4d52325e57ecfeceb6e7914",
+ "interface": "fb44af54045f1ee64b03699f53557284cbcb22627f58f9291ff74d97cd3f074c",
+ "meta": {
+  "llm_metadata": {
+   "code": "A"
+  }
+ },
+ "patch": "diff --git a/CHANGES.md b/CHANGES.md\nindex abbcd0d..1b5d66e 100644\n--- a/CHANGES.md\n+++ b/CHANGES.md\n@@ -1,3 +1,10 @@\n+0.4.3\n+=====\n+\n+- Fixed a regression: `AttributeError` when loading pickles that hold a\n+  reference to a dynamically defined class from the `__main__` module.\n+  ([issue #131]( https://github.com/cloudpipe/cloudpickle/issues/131)).\n+\n 0.4.2\n =====\n \ndiff --git a/cloudpickle/cloudpickle.py b/cloudpickle/cloudpickle.py\nindex 45cffe5..d218774 100644\n--- a/cloudpickle/cloudpickle.py\n+++ b/cloudpickle/cloudpickle.py\n@@ -262,6 +262,8 @@ class CloudPickler(Pickler):\n             if 'recursion' in e.args[0]:\n                 msg = \"\"\"Could not pickle object as excessively deep recursion required.\"\"\"\n                 raise pickle.PicklingError(msg)\n+            else:\n+                raise\n \n     def save_memoryview(self, obj):\n         self.save(obj.tobytes())\n@@ -620,12 +622,16 @@ class CloudPickler(Pickler):\n         The name of this method is somewhat misleading: all types get\n         dispatched here.\n         \"\"\"\n+        if obj.__module__ == \"__main__\":\n+            return self.save_dynamic_class(obj)\n+\n         try:\n             return Pickler.save_global(self, obj, name=name)\n         except Exception:\n             if obj.__module__ == \"__builtin__\" or obj.__module__ == \"builtins\":\n                 if obj in _BUILTIN_TYPE_NAMES:\n-                    return self.save_reduce(_builtin_type, (_BUILTIN_TYPE_NAMES[obj],), obj=obj)\n+                    return self.save_reduce(\n+                        _builtin_type, (_BUILTIN_TYPE_NAMES[obj],), obj=obj)\n \n             typ = type(obj)\n             if typ is not obj and isinstance(obj, (type, types.ClassType)):\n",
+ "test_patch": "diff --git a/tests/cloudpickle_test.py b/tests/cloudpickle_test.py\nindex 5b1bbcb..0da0a49 100644\n--- a/tests/cloudpickle_test.py\n+++ b/tests/cloudpickle_test.py\n@@ -44,11 +44,21 @@ import cloudpickle\n from cloudpickle.cloudpickle import _find_module, _make_empty_cell, cell_set\n \n from .testutils import subprocess_pickle_echo\n+from .testutils import assert_run_python_script\n \n \n HAVE_WEAKSET = hasattr(weakref, 'WeakSet')\n \n \n+class RaiserOnPickle(object):\n+\n+    def __init__(self, exc):\n+        self.exc = exc\n+\n+    def __reduce__(self):\n+        raise self.exc\n+\n+\n def pickle_depickle(obj):\n     \"\"\"Helper function to test whether object pickled with cloudpickle can be\n     depickled with pickle\n@@ -736,6 +746,62 @@ class CloudPickleTest(unittest.TestCase):\n         for t in list, tuple, set, frozenset, dict, object:\n             self.assertTrue(pickle_depickle(t.__new__) is t.__new__)\n \n+    def test_interactively_defined_function(self):\n+        # Check that callables defined in the __main__ module of a Python\n+        # script (or jupyter kernel) can be pickled / unpickled / executed.\n+        code = \"\"\"\\\n+        from testutils import subprocess_pickle_echo\n+\n+        CONSTANT = 42\n+\n+        class Foo(object):\n+\n+            def method(self, x):\n+                return x\n+\n+        foo = Foo()\n+\n+        def f0(x):\n+            return x ** 2\n+\n+        def f1():\n+            return Foo\n+\n+        def f2(x):\n+            return Foo().method(x)\n+\n+        def f3():\n+            return Foo().method(CONSTANT)\n+\n+        def f4(x):\n+            return foo.method(x)\n+\n+        cloned = subprocess_pickle_echo(lambda x: x**2)\n+        assert cloned(3) == 9\n+\n+        cloned = subprocess_pickle_echo(f0)\n+        assert cloned(3) == 9\n+\n+        cloned = subprocess_pickle_echo(Foo)\n+        assert cloned().method(2) == Foo().method(2)\n+\n+        cloned = subprocess_pickle_echo(Foo())\n+        assert cloned.method(2) == Foo().method(2)\n+\n+        cloned = subprocess_pickle_echo(f1)\n+        assert cloned()().method('a') == f1()().method('a')\n+\n+        cloned = subprocess_pickle_echo(f2)\n+        assert cloned(2) == f2(2)\n+\n+        cloned = subprocess_pickle_echo(f3)\n+        assert cloned() == f3()\n+\n+        cloned = subprocess_pickle_echo(f4)\n+        assert cloned(2) == f4(2)\n+        \"\"\"\n+        assert_run_python_script(textwrap.dedent(code))\n+\n     @pytest.mark.skipif(sys.version_info >= (3, 0),\n                         reason=\"hardcoded pickle bytes for 2.7\")\n     def test_function_pickle_compat_0_4_0(self):\n@@ -763,6 +829,12 @@ class CloudPickleTest(unittest.TestCase):\n             b'\\x14NtR.')\n         self.assertEquals(42, cloudpickle.loads(pickled)(42))\n \n+    def test_pickle_reraise(self):\n+        for exc_type in [Exception, ValueError, TypeError, RuntimeError]:\n+            obj = RaiserOnPickle(exc_type(\"foo\"))\n+            with pytest.raises((exc_type, pickle.PicklingError)):\n+                cloudpickle.dumps(obj)\n+\n \n if __name__ == '__main__':\n     unittest.main()\ndiff --git a/tests/testutils.py b/tests/testutils.py\nindex 110e2f7..6a50f97 100644\n--- a/tests/testutils.py\n+++ b/tests/testutils.py\n@@ -1,7 +1,8 @@\n import sys\n import os\n-from subprocess import Popen\n-from subprocess import PIPE\n+import os.path as op\n+import tempfile\n+from subprocess import Popen, check_output, PIPE, STDOUT, CalledProcessError\n \n from cloudpickle import dumps\n from pickle import loads\n@@ -28,9 +29,13 @@ def subprocess_pickle_echo(input_data):\n \n     \"\"\"\n     pickled_input_data = dumps(input_data)\n-    cmd = [sys.executable, __file__]\n-    cwd = os.getcwd()\n-    proc = Popen(cmd, stdin=PIPE, stdout=PIPE, stderr=PIPE, cwd=cwd)\n+    cmd = [sys.executable, __file__]  # run then pickle_echo() in __main__\n+    cloudpickle_repo_folder = op.normpath(\n+        op.join(op.dirname(__file__), '..'))\n+    cwd = cloudpickle_repo_folder\n+    pythonpath = \"{src}/tests:{src}\".format(src=cloudpickle_repo_folder)\n+    env = {'PYTHONPATH': pythonpath}\n+    proc = Popen(cmd, stdin=PIPE, stdout=PIPE, stderr=PIPE, cwd=cwd, env=env)\n     try:\n         comm_kwargs = {}\n         if timeout_supported:\n@@ -68,5 +73,42 @@ def pickle_echo(stream_in=None, stream_out=None):\n     stream_out.close()\n \n \n+def assert_run_python_script(source_code, timeout=5):\n+    \"\"\"Utility to help check pickleability of objects defined in __main__\n+\n+    The script provided in the source code should return 0 and not print\n+    anything on stderr or stdout.\n+    \"\"\"\n+    fd, source_file = tempfile.mkstemp(suffix='_src_test_cloudpickle.py')\n+    os.close(fd)\n+    try:\n+        with open(source_file, 'wb') as f:\n+            f.write(source_code.encode('utf-8'))\n+        cmd = [sys.executable, source_file]\n+        cloudpickle_repo_folder = op.normpath(\n+            op.join(op.dirname(__file__), '..'))\n+        pythonpath = \"{src}/tests:{src}\".format(src=cloudpickle_repo_folder)\n+        kwargs = {\n+            'cwd': cloudpickle_repo_folder,\n+            'stderr': STDOUT,\n+            'env': {'PYTHONPATH': pythonpath},\n+        }\n+        if timeout_supported:\n+            kwargs['timeout'] = timeout\n+        try:\n+            try:\n+                out = check_output(cmd, **kwargs)\n+            except CalledProcessError as e:\n+                raise RuntimeError(u\"script errored with output:\\n%s\"\n+                                   % e.output.decode('utf-8'))\n+            if out != b\"\":\n+                raise AssertionError(out.decode('utf-8'))\n+        except TimeoutExpired as e:\n+            raise RuntimeError(u\"script timeout, output so far:\\n%s\"\n+                               % e.output.decode('utf-8'))\n+    finally:\n+        os.unlink(source_file)\n+\n+\n if __name__ == '__main__':\n     pickle_echo()\n",
+ "install_config": {
+  "test_cmd": "pytest --no-header -rA --tb=line --color=no -p no:cacheprovider -W ignore::DeprecationWarning tests/cloudpickle_test.py tests/testutils.py"
+ }
+}

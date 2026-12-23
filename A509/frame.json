@@ -1,0 +1,41 @@
+{
+ "aio-libs__aiohttp-10551": {
+  "group": "retained"
+ },
+ "aio-libs__aiohttp-5344": {
+  "group": "current"
+ },
+ "aio-libs__aiohttp-7889": {
+  "group": "retained"
+ },
+ "aio-libs__aiohttp-7890": {
+  "group": "retained"
+ },
+ "aio-libs__aiohttp-8566": {
+  "group": "retained"
+ },
+ "aio-libs__aiohttp-8929": {
+  "group": "retained"
+ },
+ "aio-libs__aiohttp-9237": {
+  "group": "current"
+ },
+ "aio-libs__aiohttp-9238": {
+  "group": "retained"
+ },
+ "aio-libs__aiohttp-9309": {
+  "group": "current"
+ },
+ "aio-libs__aiohttp-9319": {
+  "group": "retained"
+ },
+ "cloudpipe__cloudpickle-153": {
+  "group": "retained"
+ },
+ "dynaconf__dynaconf-1184": {
+  "group": "current"
+ },
+ "enthought__traits-1115": {
+  "group": "retained"
+ }
+}

@@ -1,0 +1,27 @@
+task,start,content,different,detail
+aio-libs__aiohttp-10551,B,different,18,"[""CHANGES/10474.feature.rst"", ""CHANGES/10520.feature.rst"", ""CHANGES/10529.bugfix.rst"", ""CHANGES/10552.misc.rst"", ""CONTRIBUTORS.txt"", ""aiohttp/__init__.py"", ""aiohttp/connector.py"", ""aiohttp/helpers.py"", ""docs/client_advanced.rst"", ""docs/client_reference.rst"", ""docs/conf.py"", ""requirements/constraints.txt"", ""requirements/dev.txt"", ""requirements/lint.txt"", ""requirements/runtime-deps.in"", ""setup.cfg"", ""tests/test_benchmarks_client.py"", ""tests/test_connector.py""]"
+aio-libs__aiohttp-10551,H,equal,0,[]
+aio-libs__aiohttp-5344,B,different,6,"[""requirements/constraints.txt"", ""requirements/dev.txt"", ""requirements/doc-spelling.txt"", ""requirements/doc.txt"", ""requirements/lint.txt"", ""requirements/test.txt""]"
+aio-libs__aiohttp-5344,H,equal,0,[]
+aio-libs__aiohttp-7889,B,different,1,"["".github/dependabot.yml""]"
+aio-libs__aiohttp-7889,H,equal,0,[]
+aio-libs__aiohttp-7890,B,different,1,"["".github/dependabot.yml""]"
+aio-libs__aiohttp-7890,H,equal,0,[]
+aio-libs__aiohttp-8566,B,different,9,"[""CHANGES/8540.bugfix.rst"", ""CHANGES/8555.breaking.rst"", ""aiohttp/client_ws.py"", ""requirements/base.txt"", ""requirements/constraints.txt"", ""requirements/dev.txt"", ""requirements/runtime-deps.txt"", ""requirements/test.txt"", ""tests/test_client_ws_functional.py""]"
+aio-libs__aiohttp-8566,H,equal,0,[]
+aio-libs__aiohttp-8929,B,different,5,"[""docs/client_reference.rst"", ""requirements/constraints.txt"", ""requirements/dev.txt"", ""requirements/doc-spelling.txt"", ""requirements/doc.txt""]"
+aio-libs__aiohttp-8929,H,equal,0,[]
+aio-libs__aiohttp-9237,B,different,8,"[""CHANGES/9018.bugfix.rst"", ""CHANGES/9200.breaking.rst"", ""aiohttp/cookiejar.py"", ""aiohttp/http_parser.py"", ""aiohttp/web_middlewares.py"", ""aiohttp/web_urldispatcher.py"", ""docs/web_reference.rst"", ""tests/test_http_parser.py""]"
+aio-libs__aiohttp-9237,H,equal,0,[]
+aio-libs__aiohttp-9238,B,different,12,"[""CHANGES/9018.bugfix.rst"", ""CHANGES/9033.misc.rst"", ""CHANGES/9200.breaking.rst"", ""aiohttp/cookiejar.py"", ""aiohttp/http_parser.py"", ""aiohttp/web.py"", ""aiohttp/web_middlewares.py"", ""aiohttp/web_urldispatcher.py"", ""docs/web_quickstart.rst"", ""docs/web_reference.rst"", ""tests/test_http_parser.py"", ""tests/test_web_cli.py""]"
+aio-libs__aiohttp-9238,H,equal,0,[]
+aio-libs__aiohttp-9309,B,different,16,"["".github/codeql.yml"", ""CHANGES/9207.feature.rst"", ""CHANGES/9301.misc.rst"", ""CHANGES/9305.breaking.rst"", ""CONTRIBUTORS.txt"", ""aiohttp/client.py"", ""aiohttp/client_reqrep.py"", ""docs/client_advanced.rst"", ""examples/background_tasks.py"", ""requirements/constraints.txt"", ""requirements/dev.txt"", ""requirements/lint.in"", ""requirements/lint.txt"", ""requirements/runtime-deps.in"", ""setup.cfg"", ""tests/test_client_session.py""]"
+aio-libs__aiohttp-9309,H,equal,0,[]
+aio-libs__aiohttp-9319,B,different,3,"[""aiohttp/client_reqrep.py"", ""tests/test_client_request.py"", ""tests/test_proxy_functional.py""]"
+aio-libs__aiohttp-9319,H,equal,0,[]
+cloudpipe__cloudpickle-153,B,different,4,"[""CHANGES.md"", ""cloudpickle/cloudpickle.py"", ""tests/cloudpickle_test.py"", ""tests/testutils.py""]"
+cloudpipe__cloudpickle-153,H,equal,0,[]
+dynaconf__dynaconf-1184,B,equal,0,[]
+dynaconf__dynaconf-1184,H,equal,0,[]
+enthought__traits-1115,B,different,8,"[""docs/source/traits_user_manual/defining.rst"", ""setup.py"", ""traits/has_traits.py"", ""traits/tests/test_expression.py"", ""traits/tests/test_has_traits.py"", ""traits/tests/test_map.py"", ""traits/tests/test_prefix_map.py"", ""traits/trait_converters.py""]"
+enthought__traits-1115,H,different,1,"[""setup.py""]"

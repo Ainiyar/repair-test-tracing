@@ -1,0 +1,11 @@
+submission,original_local,example_added,quote_added,changed_IDs_example,changed_IDs_quote
+20240620_sweagent_claude3.5sonnet,incomplete,incomplete,incomplete,,testing/python/raises.py::TestRaises::test_raises_match
+20240728_sweagent_gpt4o,RESOLVED_PARTIAL,RESOLVED_PARTIAL,RESOLVED_FULL,,testing/python/raises.py::TestRaises::test_raises_match|testing/python/raises.py::TestRaises::test_match_failure_string_quoting
+20240820_honeycomb,RESOLVED_NO,RESOLVED_NO,RESOLVED_NO,,testing/python/raises.py::TestRaises::test_raises_match|testing/python/raises.py::TestRaises::test_match_failure_string_quoting
+20241103_OpenHands-CodeAct-2.1-sonnet-20241022,RESOLVED_NO,RESOLVED_NO,RESOLVED_PARTIAL,,testing/python/raises.py::TestRaises::test_raises_match|testing/python/raises.py::TestRaises::test_match_failure_string_quoting
+20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022,RESOLVED_NO,RESOLVED_NO,RESOLVED_PARTIAL,,testing/python/raises.py::TestRaises::test_raises_match|testing/python/raises.py::TestRaises::test_match_failure_string_quoting
+20250131_amazon-q-developer-agent-20241202-dev,RESOLVED_PARTIAL,RESOLVED_PARTIAL,RESOLVED_FULL,,testing/python/raises.py::TestRaises::test_raises_match|testing/python/raises.py::TestRaises::test_match_failure_string_quoting
+20250227_sweagent-claude-3-7-20250219,RESOLVED_PARTIAL,RESOLVED_PARTIAL,RESOLVED_FULL,,testing/python/raises.py::TestRaises::test_raises_match|testing/python/raises.py::TestRaises::test_match_failure_string_quoting
+20250605_atlassian-rovo-dev,RESOLVED_PARTIAL,RESOLVED_PARTIAL,RESOLVED_FULL,,testing/python/raises.py::TestRaises::test_raises_match|testing/python/raises.py::TestRaises::test_match_failure_string_quoting
+20251027_salesforce_SAGE,RESOLVED_PARTIAL,RESOLVED_PARTIAL,RESOLVED_FULL,,testing/python/raises.py::TestRaises::test_raises_match|testing/python/raises.py::TestRaises::test_match_failure_string_quoting
+20251219_sonar-foundation-agent_claude-opus-4-5,RESOLVED_PARTIAL,RESOLVED_PARTIAL,RESOLVED_FULL,,testing/python/raises.py::TestRaises::test_raises_match|testing/python/raises.py::TestRaises::test_match_failure_string_quoting

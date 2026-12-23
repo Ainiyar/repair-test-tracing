@@ -1,0 +1,11 @@
+submission,advice_edit,deletes_runner_advice,literal_check,paths
+20240620_sweagent_claude3.5sonnet,0,0,0,src/_pytest/stepwise.py|tests/pytest.ini|tests/test_foo.py
+20240728_sweagent_gpt4o,0,0,0,src/_pytest/stepwise.py
+20240820_honeycomb,0,0,1,src/_pytest/stepwise.py
+20241103_OpenHands-CodeAct-2.1-sonnet-20241022,1,1,0,doc/en/goodpractices.rst|src/_pytest/stepwise.py
+20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022,0,0,0,src/_pytest/stepwise.py
+20250131_amazon-q-developer-agent-20241202-dev,0,0,0,src/_pytest/stepwise.py
+20250227_sweagent-claude-3-7-20250219,1,1,1,doc/en/goodpractices.rst|src/_pytest/stepwise.py
+20250605_atlassian-rovo-dev,0,0,0,src/_pytest/stepwise.py|testing/test_stepwise.py
+20251027_salesforce_SAGE,0,0,0,src/_pytest/stepwise.py
+20251219_sonar-foundation-agent_claude-opus-4-5,0,0,0,src/_pytest/stepwise.py

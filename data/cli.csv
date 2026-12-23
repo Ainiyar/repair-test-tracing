@@ -1,0 +1,16 @@
+patch,strict_xpass_stops_at_a,old_doc_literal_removed,projected_full
+00,False,False,
+10,True,False,
+01,False,False,
+11,True,False,
+gold,True,False,
+20240620_sweagent_claude3.5sonnet,True,False,False
+20240728_sweagent_gpt4o,True,False,True
+20240820_honeycomb,False,False,False
+20241103_OpenHands-CodeAct-2.1-sonnet-20241022,False,True,False
+20241121_autocoderover-v2.0-claude-3-5-sonnet-20241022,False,False,False
+20250131_amazon-q-developer-agent-20241202-dev,True,False,True
+20250227_sweagent-claude-3-7-20250219,True,True,True
+20250605_atlassian-rovo-dev,True,False,True
+20251027_salesforce_SAGE,True,False,True
+20251219_sonar-foundation-agent_claude-opus-4-5,True,False,True

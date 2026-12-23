@@ -1,0 +1,37 @@
+file,records,columns in order
+data/ablation.csv,30,task | rep | rule | removed | remaining_F | score | had_target
+data/advice.csv,10,submission | advice_edit | deletes_runner_advice | literal_check | paths
+data/aligned.csv,42,mode | task | arm | rep | rc | score | observed | missing_F | missing_P | extra
+data/article_effect.csv,2,run | published_n | original_F | original_P | plus_quote_F | plus_quote_P | plus_example_F | plus_example_P | conditional_n | published_percent | conditional_percent
+data/branch.csv,8,arm | edit | repeat | rc | score | passes | missing | extra | direct
+data/check21.csv,18,task | arm | Fpass | F | Ppass | P | missing | reward
+data/cli.csv,15,patch | strict_xpass_stops_at_a | old_doc_literal_removed | projected_full
+data/contrast.csv,10,submission | original_local | example_added | quote_added | changed_IDs_example | changed_IDs_quote
+data/controls.csv,20,task | base | arm | issue_probe | Fpass | Ftotal | Ppass | Pchecked
+data/counterfactual.csv,24,task | rep | old | pre | removed_missing | old_minus_pre | v21_on_old | v21_minus_pre | only_missing_F | every_single_readd_blocks
+data/cross_check.csv,20,task | arm | rep | version | raw | counterfactual | removed
+data/decisive.csv,23,task | version | kind | test | tag | newF | newP | Qpass | Hpass
+data/fields.csv,13,task | same_after_trim | same_interface | label
+data/frames.csv,13,task | repo | url | B | H | M | same_prompt | same_reference | same_test_patch | same_production
+data/grades.csv,256,project | pr | profile | completeC | list | outcome | Fpass | Ffail | Ppass | Pfail | status
+data/issue.csv,16,arm | repeat | rc | output
+data/ledger.csv,440,task | version | arm | rep | rc | valid | F | P | score | observed | missing_F | missing_P | extra
+data/migration.csv,204,task | test | tag | v21 | old_link | outside_PR_file | confirmed
+data/official.csv,68,task | cond | observed_pass | extra | missing | passed_match | F2P | P2P | Fpass | Ppass | extra_IDs
+data/origin.csv,11,number | instance_id | upstream | base | parent | landed | url
+data/overlap.csv,22,item | paired | prompt_equal | shared_F | total_F | reports | applied | exact_manifest | full | only_shared_gain
+data/paired-transfer.csv,276,rule | restrict_touched | repo | task | flagged | gone_flagged | other | gone_other | gap
+data/pairs.csv,22,item1 | item2 | headers | shared_F | verified1 | verified2 | lite1 | lite2
+data/prior.csv,44,task | prior | title | url
+data/projection.csv,140,task | arm | rep | masked | original | list_only | symmetric
+data/protection.csv,2,log | masked | preserved
+data/recounts.csv,12,task | cond | observed_pass | extra | missing | passed_match | F2P | P2P | Fpass | Ppass | extra_IDs
+data/rep6.csv,18,item | arm | rc | files | landed | unequal | differences
+data/replay.csv,15,item | arm | rc | files | landed | unequal | differences
+data/requirements.csv,52,task | ID | owner | B | B_PR | H | H_PR | landing | full_patch
+data/scoring.csv,30,task | submission | Fsuccess | Psuccess | original | scoped | leave_one_out_in_F_order | local_probe | local_rc | checked_IDs | local_matches_archive | url
+data/selectors.csv,204,task | test | parent | no_landing_lines | earlier | group | miss
+data/statusval.csv,14,runtime | condition | passed | extra | missing | passed_match | extra_ids
+data/structure.csv,26,task | start | content | different | detail
+data/summary.csv,26,task | group | version | B | G | P | H | HP | M | Q | PQ | prevGold | newGold
+data/upgrade.csv,6,id | same_base | same_patch | same_tests | same_prompt | F | P | equalF | equalP

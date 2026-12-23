@@ -1,0 +1,29 @@
+{
+  "title": "Replication package for When a Repair Is Graded on Earlier Fixes: Tracing Individual Test Requirements in Software Repair Benchmarks",
+  "description": "<p>A developer fixed a cloudpickle exception with two lines of code. The patch passed 44 of 45 required tests. A different two-line change passed 44 tests too, including the one the first patch had missed. The worked example in this archive traces the two failures to separate changes in the project history.</p><p>Researchers can recompute grades from 440 execution records, compare two scoring rules over 140 observations, and inspect which requirements were already satisfied just before integration. The archive includes the index used to compare SWE-rebench V2 and V2.1, the six-library test-selection study, the analysis of archived SWE-bench submissions and scripts for 11 figures.</p><p>Start with README.md. The offline path uses recorded test events and history annotations. An optional source check fetches historical files by URL and verifies their hashes. The cloudpickle case includes three source revisions and a separate live replay procedure. RIGHTS.md and SOURCES.md document component terms and transformations.</p><p>The authors license their original software under MIT and their original data, figures and documentation under CC BY 4.0. Third-party materials retain their upstream terms. See LICENSE.md and RIGHTS.md in the archive.</p>",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Xilali, Ainiyaer",
+      "affiliation": "College of Computer Science and Artificial Intelligence, Fudan University",
+      "orcid": "0009-0006-7780-1019"
+    },
+    {
+      "name": "Chen, Yutian",
+      "affiliation": "College of Future Information Technology, Fudan University",
+      "orcid": "0009-0003-6180-0378"
+    }
+  ],
+  "keywords": [
+    "software testing",
+    "program repair",
+    "benchmark construction",
+    "software evolution",
+    "SWE-rebench",
+    "SWE-bench"
+  ],
+  "upload_type": "software",
+  "language": "eng",
+  "license": "mit",
+  "access_right": "open"
+}

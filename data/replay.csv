@@ -1,0 +1,16 @@
+item,arm,rc,files,landed,unequal,differences
+5189,base+public,0,319,319,0,
+5189,base+pr,0,319,319,5,sqlglot/dialects/hive.py|sqlglot/dialects/sqlite.py|sqlglot/parser.py|tests/dialects/test_hive.py|tests/dialects/test_sqlite.py
+5189,parent+pr,0,319,319,0,
+776,base+public,0,276,276,0,
+776,base+pr,0,276,276,3,src/pendulum/__init__.py|src/pendulum/date.py|tests/datetime/test_getters.py
+776,parent+pr,0,276,276,0,
+2401,base+public,0,647,647,0,
+2401,base+pr,0,645,647,5,changes/1530.bugfix.rst|changes/2402.misc.rst|src/briefcase/bootstraps/toga.py|src/briefcase/platforms/windows/app.py|tests/commands/new/test_build_gui_context.py
+2401,parent+pr,0,647,647,0,
+1782,base+public,0,520,520,0,
+1782,base+pr,0,520,520,2,src/agents/models/chatcmpl_converter.py|tests/test_anthropic_thinking_blocks.py
+1782,parent+pr,0,520,520,0,
+56,base+public,0,52,52,3,cxxheaderparser/parser.py|tests/test_class.py|tests/test_union.py
+56,base+pr,0,52,52,0,
+56,parent+pr,0,52,52,0,
